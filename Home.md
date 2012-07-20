@@ -5,6 +5,7 @@
 ## What are you looking for?
 
   * Tutorials
+  * Recipes
   * FAQ's
   * User's Guide
   * Documentation
