@@ -5,7 +5,7 @@
 ## What are you looking for?
 
   * Tutorials
-  * [Recipes](OXE/ximdex/wiki/Recipes)
+  * [Recipes](wiki/Recipes)
   * FAQ's
   * User's Guide
   * Documentation
