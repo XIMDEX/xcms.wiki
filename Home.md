@@ -4,11 +4,11 @@
 
 ## What are you looking for?
 
-  * Tutorials
+  * [Tutorials](wiki/tutorials)
   * [Recipes](wiki/Recipes)
-  * FAQ's
-  * User's Guide
-  * Documentation
+  * [FAQ's](wiki/faqs)
+  * [User's Guide](wiki/userguide)
+  * [Documentation](wiki/docum)
 
-[Visit Ximdex Web](www.ximdex.com)
+[Visit Ximdex Web](http://www.ximdex.com)
 
