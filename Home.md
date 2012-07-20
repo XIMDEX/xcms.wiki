@@ -5,8 +5,10 @@
 ## What are you looking for?
 
   * Tutorials
-  * RecipesQ's
+  * Recipes
+  * FAQ's
   * User's Guide
   * Documentation
 
-hola[este]([este](www.ximdex.com)
+[Visit Ximdex Web](www.ximdex.com)
+
