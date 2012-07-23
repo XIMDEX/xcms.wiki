@@ -1,5 +1,5 @@
 # Always present
 
-* Home
+* [Home](wiki/Home)
 * Contact
 * Website
