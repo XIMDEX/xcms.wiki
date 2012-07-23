@@ -10,5 +10,5 @@
   * [User's Guide](wiki/userguide)
   * [Documentation](wiki/docum)
 
-[Visit Ximdex Web](http://www.ximdex.com)
+[Visit our website!](http://www.ximdex.com)
 
