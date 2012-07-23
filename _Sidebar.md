@@ -1,5 +1,5 @@
 # Always present
 
-* [Home](/)
+* [Home](https://github.com/OXE/ximdex/wiki)
 * Contact
 * Website
