@@ -10,5 +10,5 @@
   * [User's Guide](wiki/userguide)
   * [Documentation](wiki/docum)
 
-[Visit our website!](http://www.ximdex.com)
+
 
