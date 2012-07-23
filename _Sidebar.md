@@ -1,5 +1,5 @@
-# Always present
+# Topics
 
 * [Home](https://github.com/OXE/ximdex/wiki)
-* Contact
-* Website
+* How do I start?
+* Easy Recipes
