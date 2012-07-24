@@ -1,7 +1,9 @@
 ![Ximdex logo](http://www.ximdex.com/images/logo_ximdex.png)
 
 # Welcome to the Ximdex wiki!
-
+* What is ximdex?
+* Why is different from others?
+* Who are we?
 ## What are you looking for?
 
   * [Tutorials](wiki/tutorials)
