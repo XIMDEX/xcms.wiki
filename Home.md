@@ -4,6 +4,8 @@
 * What is ximdex?
 * Why is different from others?
 * Who are we?
+* Ximdex basics
+
 ## What are you looking for?
 
   * [Tutorials](wiki/tutorials)
