@@ -1,5 +1,7 @@
 ## Ximdex's NodeTypes Reference
 
+This is only a simplified screenshot. A complete view of this data is stored on _NodeTypes_ table in the [Ximdex's datamodel](wiki/datamodel).
+
 <table>
 <thead>
 <tr>
