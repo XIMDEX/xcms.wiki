@@ -2,7 +2,7 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 
 ## Ximdex is based on NodeTypes
 
-All the documents in Ximdex are stored in a **tree structure**. So we call them **nodes**. Also, each node has a **NodeType** associated (see the [NodeTypes list](wiki/NodeTypes-list)). 
+All the documents in Ximdex are stored in a **tree structure**. So we call them **nodes**. Also, each node has a **NodeType** associated (see the [NodeTypes list](NodeTypes-list)). 
 
 ## Ximdex is MVC oriented: Actions
 
