@@ -6,8 +6,8 @@
 ## Start Point
 * What is ximdex?
 * Why is different from others?
-* Who are we?
-* [Ximdex basics](basics)
+* [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
+* [Ximdex basics](wiki/basics)
 
 ## What are you looking for?
 
