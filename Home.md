@@ -1,10 +1,13 @@
 ![Ximdex logo](http://www.ximdex.com/images/logo_ximdex.png)
 
 # Welcome to the Ximdex wiki!
+***
+
+## Start Point
 * What is ximdex?
 * Why is different from others?
 * Who are we?
-* Ximdex basics
+* [Ximdex basics](basics)
 
 ## What are you looking for?
 
