@@ -1,0 +1,1 @@
+The following table describes (in a short way) all the Ximdex actions.
