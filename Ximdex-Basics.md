@@ -17,6 +17,9 @@ Nowadays we are using [RNG schema](http://relaxng.org) for visual templates and 
 
 ## Ximdex's features are expandable with modules
 
-We also develop some modules that extends the Ximdex funcionality. We have _public (and free) modules_ like [ximNEWS](ximnews), [ximSYNC](ximsync) and [ximTAGS](ximtags). All of them are released with the Ximdex core and you are beable to install them during the installations process.
+We also develop some modules that extends the Ximdex funcionality. We have _public (and free) modules_ like [ximNEWS](ximnews), [ximSYNC](ximsync) and [ximTAGS](ximtags). All of them are released with the Ximdex core and you are beable to install them during the installation process.
 
-Also, we have _private modules_. You can purchase them to increase Ximdex goodies.
+Also, we have _private modules_. You can purchase them to increase the Ximdex goodies. Some examples:
+* **ximRA**: Automatic references from the web for your content. Semantize your documents!
+* **ximPUBLISHtools**: Reports and graphs to logging and monitorizing your publish process.
+* **ximNOTA**: Create and store metadata related with your files (images, PDF documents,...).
