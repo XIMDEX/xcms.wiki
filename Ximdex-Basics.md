@@ -2,9 +2,9 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 
 ### Ximdex is based on NodeTypes
 
-All the documents in Ximdex are stored in a **tree structure**. So we call them **nodes**. Also, each node has a **NodeType** associated (see the [NodeTypes list](NodeTypes-list)). 
+All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. Also, each node has a **NodeType** associated (see the [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
 
-### Ximdex is MVC oriented: Actions
+### Ximdex is MVC oriented: Actions on nodes
 
 For each NodeType, Ximdex associates some specific actions. This actions are the operations that you can do on your nodes. You can see the [Actions list](Actions-list) as reference.
 
@@ -12,6 +12,8 @@ You will find these actions definitions on the **actions folder** (see [code str
 
 ### Ximdex builds his documents based on templates
 One of the most important features of Ximdex is its template-oriented development. Before you create documents you have to implement a pair of templates: a visual template and a transformation template.
+
+Once you ga
 
 Nowadays, we are using [RNG schema](http://relaxng.org) for visual templates and [XSLT](http://www.w3.org/TR/xslt) for transformation templates.
 
