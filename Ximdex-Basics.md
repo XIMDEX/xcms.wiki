@@ -4,7 +4,7 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 ***
 All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. Each node has a associated **NodeType** (see the [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
 
-![Ximdex Tree Structure](https://www.dropbox.com/s/xbinoynwcx15ed4/tree.png)
+![Ximdex Tree Structure](http://www.dropbox.com/s/xbinoynwcx15ed4/tree.png)
 
 ### Ximdex is MVC oriented: Actions on nodes
 ***
