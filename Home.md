@@ -4,10 +4,11 @@
 ***
 
 ## Start Point
-* What is ximdex?
-* Why is different from others?
-* [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
+* [What is Ximdex?](wiki/What-is-Ximdex?)
+* [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
 * [Ximdex basics](wiki/Ximdex-Basics)
+* [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
+
 
 ## What are you looking for?
 
