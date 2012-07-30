@@ -11,4 +11,4 @@ If you select **rendering in Ximdex**, the [transformation proccess](transformat
 ### 2. How can I add images to a news?
 ### 3. Where should I store mi XSL?
 ### 4. How can I associate and disassociate news from a bulletin?
-
+### 5. Why do content appear on my new created document?
