@@ -26,11 +26,9 @@ Ximdex optimizes the business processes of enterprises and organizations storing
 
 ![XML content](http://www.ximdex.com/images/github/xml.png)
 
-
-
 ### Ximdex is totally aseptic with your web portal's languages
 ***
-Ximdex is independent 
+Ximdex is independent of the language you choose to build your website.
 
 ### Ximdex builds his documents based on templates
 ***
@@ -44,7 +42,7 @@ On the **visual template** you must define the existing elements and the relatio
 
 Nowadays, we are using [RNG schema](http://relaxng.org) for visual templates and [XSLT](http://www.w3.org/TR/xslt) for transformation templates.
 
-See [here](wiki/templates_examples) some templates examples.
+See [here](templates_examples) some templates examples.
 
 ### Ximdex's features are expandable with modules
 ***
