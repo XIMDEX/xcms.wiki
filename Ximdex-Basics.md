@@ -53,8 +53,8 @@ Also, we have _private modules_. You can purchase them to increase the Ximdex go
 * **ximPUBLISHtools**: Reports and graphs to logging and monitorizing your publish process.
 * **ximNOTA**: Create and store metadata related with your files (images, PDF documents,...).
 
-
-
-
-
+### Take the control of everything with the Control Center
 ***
+Ximdex provides a Control Center where you can manage all the basic parameters of your website: _languages_, _workflow_, _roles_, _users_, _groups_, ...
+
+![Ximdex Control Center](http://www.ximdex.com/images/github/control.png)
