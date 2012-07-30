@@ -1,5 +1,6 @@
 # FAQ's about Ximdex
 
+
 ### What are the needed requirements to manage content with Ximdex?
 ***
 A current generation internet browser is all that is needed as all Ximdex functions are managed remotely through a browser.
