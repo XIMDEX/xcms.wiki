@@ -1,7 +1,15 @@
 # FAQ's about Ximdex
 
-### 1. What's the meaning of _Rendering in_ when I create a new channel on Ximdex?
+### What are the needed requirements to manage content with Ximdex?
+***
+A current generation internet browser is all that is needed as all Ximdex functions are managed remotely through a browser.
 
+### What conditions are necessary to install Ximdex?
+***
+Ximdex Content Management System can be installed on any PC running Linux or Windows, as its environment is decoupled and has no large hardware requirements. The use of our decoupled publishing technology enables a large organization to be managed with a basic server computer.
+
+### What's the meaning of _Rendering in_ when I create a new channel on Ximdex?
+***
 Ximdex is capable to renderize your documents statically on the same server where the CMS is running, or on a dynamic way on your remote server.
 
 This graph show you how:
