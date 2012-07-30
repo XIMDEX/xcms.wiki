@@ -2,7 +2,9 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 
 ### Ximdex is based on NodeTypes
 ***
-All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. Each node has a associated **NodeType** (see the [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
+All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. If a node doesn't contain other nodes, it's a terminal node or a leaf node.
+
+Each node has a associated **NodeType** (see the [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
 
 ![Ximdex Tree Structure](http://www.ximdex.com/images/github/tree.png)
 
@@ -14,10 +16,15 @@ For each NodeType, Ximdex associates some specific actions. This actions are the
 
 You will find these actions definitions on the **actions folder** (see [code structure](codestructure) for further information).
 
+All the Ximdex actions are structured in the same way: a main _PHP script_ which controls the action, a _Smarty template_ to present the information to the user and a _resource folder_ where we can store extra files like JS scripts or CSS files.
+
+To learn more about Actions, visit the [Documentation]().
+
 ### Ximdex stores all the documents in XML
 ***
 Ximdex optimizes the business processes of enterprises and organizations storing in XML all content and documents managed. 
 
+![XML content](http://www.ximdex.com/images/github/xml.png)
 
 
 
