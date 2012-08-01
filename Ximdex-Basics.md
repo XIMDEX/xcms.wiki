@@ -4,7 +4,7 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 ***
 All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. If a node doesn't contain other nodes, it's a terminal node or a leaf node.
 
-Each node has an associated **NodeType** (see the complete [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
+Each node has an associated **NodeType** (see the complete [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we are dealing with.
 
 ![Ximdex Tree Structure](http://www.ximdex.com/images/github/tree.png)
 
@@ -26,11 +26,7 @@ Ximdex improves the business processes of enterprises and organizations storing 
 
 ![XML content](http://www.ximdex.com/images/github/xml.png)
 
-### Ximdex is totally aseptic with your web portal's languages
-***
-Ximdex is independent of the language you choose to build your website.
-
-### Ximdex builds his documents based on templates
+### Ximdex builds its documents based on templates
 ***
 One of the most important features of Ximdex is its template-oriented development. The structure of each document and its elements is completely free. Your choose how the documents' structure it's going to be.
 
@@ -43,6 +39,10 @@ On the **visual template** you must define the existing elements and the relatio
 Nowadays, we are using [RNG schema](http://relaxng.org) for visual templates and [XSLT](http://www.w3.org/TR/xslt) for transformation templates.
 
 See [here](templates_examples) some templates examples.
+
+### Ximdex is totally aseptic with your web portal's languages
+***
+Ximdex is independent of the language you choose to build your website. Your documents are simple and easy XML formatted, so you decide what transformation you are going to apply. All depends on how you implement your _Transformation Templates_.
 
 ### Ximdex's features are expandable with modules
 ***
