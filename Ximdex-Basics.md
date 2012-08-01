@@ -4,13 +4,13 @@ In order to have a first global idea about how Ximdex works, we describe here a 
 ***
 All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. If a node doesn't contain other nodes, it's a terminal node or a leaf node.
 
-Each node has a associated **NodeType** (see the [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
+Each node has an associated **NodeType** (see the complete [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we've got.
 
 ![Ximdex Tree Structure](http://www.ximdex.com/images/github/tree.png)
 
 ### Ximdex is MVC oriented: Actions on nodes
 ***
-For each NodeType, Ximdex associates some specific actions. This actions are the operations that you can do on your nodes. You can see the [Actions list](Actions-list) as reference.
+For each NodeType, Ximdex associates specific actions. This actions are the operations that you can do on your nodes (see the [Actions list](Actions-list) as reference).
 
 ![Ximdex Actions](http://www.ximdex.com/images/github/actions.png)
 
