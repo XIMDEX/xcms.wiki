@@ -4,9 +4,9 @@
 ***
 
 ## Start Point
-* [What is Ximdex?](wiki/What-is-Ximdex?)
+* [What is Ximdex?](What-is-Ximdex?)
 * [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
-* [Ximdex basics](wiki/Ximdex-Basics)
+* [Ximdex basics](Ximdex-Basics)
 * [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
 
 
