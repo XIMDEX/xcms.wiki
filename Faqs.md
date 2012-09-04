@@ -2,13 +2,17 @@
 
 There are here a few usual questions that could be useful in the use of our Semantic CMS. If you can't find what you are lookin for, please, email us at _help@ximdex.org_. Thanks in advance!
 
-### What are the needed requirements to manage content with Ximdex?
-***
-A current generation internet browser is all that is needed as all Ximdex functions are managed remotely through a browser.
-
 ### What conditions are necessary to install Ximdex?
 ***
-Ximdex Content Management System can be installed on any PC running Linux or Windows, as its environment is decoupled and has no large hardware requirements. The use of our decoupled publishing technology enables a large organization to be managed with a basic server computer.
+Ximdex Content Management System can be installed on any PC (or Mac) running with Linux or Windows. There isn't any large hardware requirements. The use of our decoupled publishing technology enables a large organization to be managed with a basic server computer.
+
+### What are the needed requirements to manage content with Ximdex?
+***
+Once you have your Ximdex CMS installed, simply a current generation web browser is all that you need to manage all the Ximdex functions and features. Also, people who wants to snoop a little into Ximdex's 
+
+### How can I create a new channel on Ximdex?
+***
+It's easy. Go to the **Control Center** tab, and select the **Channel Manager**. There create a new channel providing a _name_, an _extension _(which will be appended to all your documents published on this new channel) and a _description_. Later, return to the Projects tab and select the new created channel on your server node by accesing to its _heritable properties_.
 
 ### What's the meaning of _Rendering in_ when I create a new channel on Ximdex?
 ***
