@@ -1,5 +1,6 @@
 # FAQ's about Ximdex
 
+There are here a few usual questions that could be useful in the use of our Semantic CMS. If you can't find what you are lookin for, please, email us at _help@ximdex.org_. Thanks in advance!
 
 ### What are the needed requirements to manage content with Ximdex?
 ***
