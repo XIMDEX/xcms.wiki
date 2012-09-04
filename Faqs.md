@@ -12,7 +12,7 @@ Once you have your Ximdex CMS installed, simply a current generation web browser
 
 ### How can I create a new channel on Ximdex?
 ***
-It's easy. Go to the **Control Center** tab, and select the **Channel Manager**. There create a new channel providing a _name_, an _extension _(which will be appended to all your documents published on this new channel) and a _description_. Later, return to the Projects tab and select the new created channel on your server node by accesing to its _heritable properties_.
+It's easy. Go to the **Control Center** tab, and select the **Channel Manager**. There, create a new channel providing a _name_, an _extension_ (which will be appended to all your documents published on this new channel) and a _description_. Later, return to the Projects tab and select the new created channel on your server node by accesing to its _heritable properties_.
 
 ### What's the meaning of _Rendering in_ when I create a new channel on Ximdex?
 ***
