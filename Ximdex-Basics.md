@@ -52,6 +52,7 @@ Also, we have _private modules_. You can purchase them to increase the Ximdex go
 * **ximRA**: Automatic references from the web for your content. Semantize your documents!
 * **ximPUBLISHtools**: Reports and graphs to logging and monitorizing your publish process.
 * **ximNOTA**: Create and store metadata related with your files (images, PDF documents,...).
+* **xHawk**: .
 
 ### Take the control of everything with the Control Center
 ***
