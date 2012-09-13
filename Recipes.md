@@ -4,6 +4,8 @@ Here you can find some **recipes** we have prepared for you. They are classified
 
 Hungry? :P
 
+## Installing Ximdex (easy)
+
 ## Create a new Project (easy)
 
 ## Create a new Server (medium)
