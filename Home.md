@@ -1,6 +1,6 @@
 ![Ximdex logo](http://www.ximdex.com/images/logo_ximdex.png)
 
-# Welcome to the Ximdex wiki!
+# Welcome to the Ximdex CMS wiki!
 ***
 ## News
 [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
