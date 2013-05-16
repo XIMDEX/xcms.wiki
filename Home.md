@@ -1,7 +1,7 @@
 ![Ximdex logo](http://www.ximdex.com/images/logo_ximdex.png)
 
 # Welcome to the Ximdex CMS wiki!
-***
+
 ## News
 (16th May 2013) [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
 
@@ -10,6 +10,7 @@
 * [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
 * [Ximdex basics](wiki/Ximdex-Basics)
 * [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
+* [Ximdex CMS DEMO](http://demo.ximdex.com)
 
 
 ## What are you looking for?
@@ -22,3 +23,4 @@
 
 
 
+***
