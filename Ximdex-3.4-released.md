@@ -15,3 +15,18 @@ We also developed a new **image gallery** where you can preview in a glance all 
 You can browse and preview each of the images individually by clicking on each of them. A info box will be displayed as you can see in the following image:
 
 ![Image Gallery](http://3.bp.blogspot.com/-UBGJ4a3abHI/UZCRs4rRLjI/AAAAAAAAACc/c4wM_15WR90/s400/picasso_gallery.png)
+
+It shows the most important data of each image such as its _dimmensions_, its _size_ in bytes, its _name_ and its _unique identifier_ (nodeID). It also lets you view the image in its actual size on a new browser tab.
+
+One of the most important bugs we fixed for this release has been the ability to edit PHP files with [codemirror](http://codemirror.net/), the extension we use to edit our plain text documents.
+
+![PHP on Codemirror](http://4.bp.blogspot.com/-FtgkgD-XlIQ/UZCXDzbdW6I/AAAAAAAAACs/4Pd9NvZK2q8/s400/PHP_edit.png)
+
+It was induced for an error on the library import routine, but we can already see the syntax highlighting of the PHP code while we are writing it. Now it is possible to manage and publish your PHP scripts from Ximdex interface.
+
+A related improvement it's related to Xowl, our document enrichment module. We are now beable to make requests to our Apache Stanbol service and easily add its results to our documents with only a single click. So, we have expanded the number of available semantic enrichment services of our CMS.
+
+This feature is already integrated in our [on-line demo](http://demo.ximdex.com/demo), so come over and see it for yourself!
+
+![Stanbol service](http://2.bp.blogspot.com/-3uPOhnx_-3U/UZCfAXotVNI/AAAAAAAAADI/sOv56jPYuRU/s400/stanbol.png)
+We have also incorporated a few crumbs of bread in our XML editor Xedit, so that at all times we know what we document element. We've located at the top XML editor. We can perform the same actions on the crumbs of our XML elements (update, insert, etc).
