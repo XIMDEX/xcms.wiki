@@ -3,7 +3,7 @@
 # Welcome to the Ximdex CMS wiki!
 ***
 ## News
-[Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
+(16th May)[Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
 
 ## Start Point
 * [What is Ximdex?](wiki/What-is-Ximdex?)
