@@ -42,4 +42,4 @@ You can _fork_ [Ximdex CMS on GitHub](https://github.com/XIMDEX/ximdex) and help
 
 Stay in touch. Fresh news will come. ;-)
 
-[download Ximdex CMS v3.4](http://www.ximdex.org/descargas.html)
+[[Download Ximdex CMS v3.4]](http://www.ximdex.org/descargas.html)
