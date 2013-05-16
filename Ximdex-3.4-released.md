@@ -34,11 +34,11 @@ We have also incorporated breadcrumbs on Xedit, our XML editor. We can know in w
 
 ![Breadcrumbs on Xedit](http://2.bp.blogspot.com/-QAti36mLVDE/UZN0BKm23SI/AAAAAAAAADY/-ETS5FzK-zk/s320/migas.png)
 
-Finally, as R&D task, we have started to develop a context menu that will help us in the near future as a starting point to include new content and documentation in Ximdex CMS. Also, we are working on a new module focused on simple websites (like launchpages) generation. Hot stuff in this module will be the graphic design and its adaptation to mobile devices. This module facilitates the learning curve Ximdex.
+Finally, as R&D task, we have started to develop a **context menu** that will help us in the near future as a starting point to include new content and documentation in Ximdex CMS. Also, we are working on a **new module** focused on simple websites (like _launchpages_) generation. Hot stuff in this module will be the graphic design and its adaptation to mobile devices. This module facilitates the learning curve Ximdex CMS.
 
-Para más detalle de los cambios de esta nueva versión de Ximdex CMS puedes consultar nuestro CHANGELOG.
+For further details on this new version, you can check our [CHANGELOG](https://github.com/XIMDEX/ximdex/blob/master/CHANGELOG).
 
-You can _fork_ Ximdex CMS on GitHub and help us in its development and improvement. Developers like @adperezmorales and @trasweb have already given their ideas and changes.
+You can _fork_ [Ximdex CMS on GitHub](https://github.com/XIMDEX/ximdex) and help us in its development and improvement. Developers like [@adperezmorales](https://twitter.com/adperezmorales) and [@trasweb](https://twitter.com/trasweb) have already shared with us their ideas and changes.
 
 Stay in touch. Fresh news will come. ;-)
 
