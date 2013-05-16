@@ -29,4 +29,7 @@ A related improvement it's related to Xowl, our document enrichment module. We a
 This feature is already integrated in our [on-line demo](http://demo.ximdex.com/demo), so come over and see it for yourself!
 
 ![Stanbol service](http://2.bp.blogspot.com/-3uPOhnx_-3U/UZCfAXotVNI/AAAAAAAAADI/sOv56jPYuRU/s400/stanbol.png)
-We have also incorporated a few crumbs of bread in our XML editor Xedit, so that at all times we know what we document element. We've located at the top XML editor. We can perform the same actions on the crumbs of our XML elements (update, insert, etc).
+
+We have also incorporated breadcrumbs on Xedit, our XML editor. We can know in what element in the document we are situated on. We've located them at the top XML editor and we can now perform the same actions onto these breadcrumbs than in our XML elements (update, insert, etc).
+
+![Breadcrumbs on Xedit](http://2.bp.blogspot.com/-QAti36mLVDE/UZN0BKm23SI/AAAAAAAAADY/-ETS5FzK-zk/s320/migas.png)
