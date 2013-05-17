@@ -20,7 +20,7 @@
   * [FAQ's](wiki/faqs)
   * [User's Guide](wiki/userguide)
   * [Documentation](wiki/docum)
-
+  * [Contribute](wiki/contribute)
 
 
 ***
