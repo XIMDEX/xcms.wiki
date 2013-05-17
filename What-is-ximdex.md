@@ -1,5 +1,7 @@
 # What's Ximdex?
 
+![Ximdex Logo](https://www.dropbox.com/s/x609rlig0oo53oq/logo_ximdex-80x80.png?m)
+
 **Ximdex** is a powerful content management system (CMS) that simplifies the process of information management through the use of semantic technologies. Ximdex is a visual tool for automatic generation of portals and web applications, DTV, mobile.
 
 **Ximdex** easily brings structure to web sites visually, managing your documents so as any constituent elements (videos, images, applications, audio...). You can quickly find files for its edition or reuse in other content.
