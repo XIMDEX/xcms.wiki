@@ -11,7 +11,7 @@ Thus, for example, a label _<p>_ in an XML file does not have to be a paragraph,
 ## Parts of a XML element
 XML element means each of the pieces of information that make up an XML document, and has the general format:
 
-     ** &lt;element attribute1=”value1” attribute2=”value2”&gt;… content …&lt;/element&gt; **
+**&lt;element attribute1=”value1” attribute2=”value2”&gt;… content …&lt;/element&gt;**
 
 We explain in detail each of its parts:
 
