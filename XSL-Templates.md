@@ -19,4 +19,4 @@ We explain in detail each of its parts:
 * **Properties or attributes:** They are additional information that is added to the XML element in its opening tag, always with the format _attribute = "value"_, being obligatory quotes. You can add as many attributes as necessary.
 * **Content:** It is what it is bounded between labels start and end of the XML element. In the simplest case is just unstructured text, but can also include other elements, and can reach a recursive hierarchical structure, which is what characterizes the XML language.
 
-Finally, note that for considering a well-formed XML, there needs to be a single parent node that is the root of the whole structure.
+Finally, note that for considering a well-formed XML, there needs to be a single parent node that is the **root** of the whole structure.
