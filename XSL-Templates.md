@@ -6,7 +6,7 @@ Its main advantages are that it is a simple format, standard, extensible, beside
 ## XML compared with HTML
 Like HTML, the XML language is based on tags or labels, that is, words in angle brackets ( _<_ and _>_ ) and attributes of the form _name = "value"_. But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application using the file.
 
-Thus, for example, a label _<p>_ in an XML file does not have to be a paragraph, it may be a _price_, a parameter, etc.. Another distinctive feature is that there is discrimination XML is case sensitive, i.e. _<price>_ element differs from another _<Price>_.
+Thus, for example, a label _<p>_ in an XML file does not have to be a paragraph, it may be a _price_, a parameter, etc.. Another distinctive feature is that there is discrimination XML is case sensitive, i.e. _&lt;price&gt;_ element differs from another _<Price>_.
 
 ## Parts of a XML element
 XML element means each of the pieces of information that make up an XML document, and has the general format:
