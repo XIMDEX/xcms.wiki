@@ -1,3 +1,3 @@
-* [XSL templates in Ximdex CMS.](wiki/XSL-Templates)
-* [RNG schemas in Ximdex CMS.](wiki/RNGSchemas)
+* [XSL templates in Ximdex CMS.](XSL-Templates)
+* [RNG schemas in Ximdex CMS.](/RNG-Schemas)
 * Ximdex CMS interface description.
