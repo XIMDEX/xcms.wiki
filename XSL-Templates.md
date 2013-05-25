@@ -1,10 +1,10 @@
 # Introduction to XML
-Ximdex is based on XML, its acronym in English, eXtensible Markup Language or extensible annotation language. It consists of a set of rules used to planning and producing structured text files.
+Ximdex is based on XML (eXtensible Markup Language). It consists of a set of rules used to planning and producing structured text files.
 
 Its main advantages are that it is a simple format, standard, extensible, besides not being tied to any private company, platform or programming language, making it ideal as a tool for communication and interoperability. XML is already widely used language that is a first step on the road to the ideal of the semantic web.
 
 ## XML compared with HTML
-Like HTML XML language is based on tags or labels, that is, words in angle brackets (<'and'> ') and attributes of the form name = "value". But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application using the file.
+Like HTML, the XML language is based on tags or labels, that is, words in angle brackets (_<_ and _>_) and attributes of the form _name = "value"_. But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application using the file.
 
 Thus, for example, a label <p> in an XML file does not have to be a paragraph, it may be a price, a parameter, etc.. Another distinctive feature is that there is discrimination XML is case sensitive, ie <price> element differs from another <Price>.
 
