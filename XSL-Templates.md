@@ -8,48 +8,52 @@ As HTML, XML language is based on _tags_ or _labels_, that is, words in angle br
 
 ```name = "value" ```
 
-But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application using the file.
+But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application that is using the file.
 
-Thus, for example, a label _<p>_ in an XML file does not have to be a paragraph, it may be a _price_, a parameter, etc.. Another distinctive feature is that there is discrimination XML is case sensitive, i.e. _&lt;price&gt;_ element differs from another _&lt;Price&gt;_.
+Thus, for example, a label _<p>_ in an XML file does not have to be necessarily a paragraph, it could be a _price_, a _parameter_, etc.. Another distinctive feature is that there is discrimination XML is **case sensitive**, i.e. _&lt;price&gt;_ element differs from another _&lt;Price&gt;_.
 
 ### 1.2- Parts of a XML element
 XML element means each of the pieces of information that make up an XML document, and has the general format:
 
-**&lt;element attribute1=”value1” attribute2=”value2”&gt;… content …&lt;/element&gt;**
+```&lt;element attribute1=”value1” attribute2=”value2”&gt;… content …&lt;/element&gt;```
 
 We explain in detail each of its parts:
 
-* **Tags:** They must always be enclosed in angle brackets ('<' and '>'). Always specify the closing tag, with the possibility of using an abbreviated syntax if the element has no content: attribute2="value2" attribute1="value1" <item />. As a recommendation, the name chosen for the labels should be descriptive enough to easily identify the purpose of the item.
-* **Properties or attributes:** They are additional information that is added to the XML element in its opening tag, always with the format _attribute = "value"_, being obligatory quotes. You can add as many attributes as necessary.
-* **Content:** It is what it is bounded between labels start and end of the XML element. In the simplest case is just unstructured text, but can also include other elements, and can reach a recursive hierarchical structure, which is what characterizes the XML language.
+* **Tags:** They must always be enclosed in angle brackets ('<' and '>') and always specify the closing tag, with the possibility of using an abbreviated syntax if the element has no content: 
 
-Finally, note that for considering a well-formed XML, there needs to be a single parent node that is the **root** of the whole structure.
+```&lt;element attribute2="value2" attribute1="value1"/&gt;```
+
+As a recommendation, the name chosen for the labels should be descriptive enough to easily identify the purpose of the item.
+* **Properties or attributes:** They are additional information that is added to the XML element in its opening tag, always with the format _attribute = "value"_, being obligatory quotes. You can add as many attributes as necessary.
+* **Content:** It is what it is bounded between the start and end labels of the XML element. In the simplest case is just unstructured text, but can also include other elements, and can reach a recursive hierarchical structure, which is what characterizes the XML language.
+
+Finally, note that for considering a well-formed XML, there needs to be a **single parent** node that is the _root_ of the whole structure.
 
 ## 2- Introduction to content transformation on Ximdex.
 
-The structure Ximdex Project Manager to work with independent projects. Each of the projects has a repository Ximdex transformation templates (XSL templates) common to the different servers contained in each project. These templates are stored in the folder ximptd. To become more familiar with the interface Ximdex please read the manual interface description Ximdex.
+The structure of the Ximdex Project Manager allows to work with several and independent projects. Each of them has a templates folder (XSL templates) and common to the different servers contained in each project. These templates are stored in the folder **ximptd**. To become more familiar with the Ximdex interface, please read the Ximdex's interface description here.
 
-Also, a server node within each project can contain different levels Ximdex (or sections) where sorting and organizing information, for hierarchical directories of a filesystem.
+Also, a server node defined on our project can contain different levels (or sections) where sorting and organizing information, as hierarchical directories of a filesystem.
 
 [Image1]
 
-Each of these levels contains a folder with XML documents that make up the information (ximdoc folder) and another folder where you store your own XSL templates that level (ximptd too).
+Each of these levels contains a folder with XML documents (the **ximdoc** folder), where Ximdex stores your documents and another folder where you store your own XSL templates only for that level (called **ximptd** too).
 
-RNG visualization templates are stored in the folder ximpvd that is unique for each project. This folder contains files with the. Xml structures that define our documents. We have as many as different documents we handle in our portal.
+RNG visualization schemas are stored in the folder **ximpvd** that is unique for each project. This folder contains XML files that define the structure of our documents. We will have as many as different documents we manage in our portal.
 
 ### 2.1- Ximdex transformation engine
 The Ximdex transformation engine is responsible for process and convert XML documents contained in Ximdex, generating an output in the format selected by the user.
-Use for this transformation templates specified within the document level or, alternatively, that falls in the common folder to the project.
+For that task, Ximdex uses these XSL transformation templates specified within the document level or, alternatively, in the main ximptd folder of the project.
 
 ### 2.2- The Docxap Tag
 
-Ximdex manages XML documents optimally preparing for its future transformations are fast and instant. Therefore, to begin the process of transformation (whether to render the document in the XML editor for publication or production servers) adds a unique label at the beginning of the XML document to add a number of additional attributes to our content. This label is the label <docxap>.
+Ximdex manages XML documents optimally preparing for its future transformations. Therefore, to begin the process of transformation (whether to render the document in the XML editor for publication or production servers), Ximdex adds a unique label at the beginning of the XML document and some additional attributes to our content. This label is the label **&lt;docxap&gt;**.
 
-For example, the label <docxap> could be:
-`
-`  <docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'  parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index" nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
+For example, the <docxap> label could be:
+
+```<docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'  parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index" nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
   <!-- mi documento XML-->
-  </docxap>
+  </docxap>```
 
 The additional benefit of adding this label is that we can stop worrying XML document format that we are creating. As discussed in section 1.2 of this document, the XML schema requires that there be a parent node and unique to each document to be considered well-formed XML. The label will act as <docxap> as parent node of all our documents in Ximdex.
 
