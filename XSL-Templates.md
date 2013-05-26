@@ -43,48 +43,48 @@ RNG visualization schemas are stored in the folder **ximpvd** that is unique for
 
 ### 2.1- Ximdex transformation engine
 The Ximdex transformation engine is responsible for process and convert XML documents contained in Ximdex, generating an output in the format selected by the user.
-For that task, Ximdex uses these XSL transformation templates specified within the document level or, alternatively, in the main ximptd folder of the project.
+For that task, Ximdex uses these XSL transformation templates specified within the document level or, alternatively, in the main **ximptd** folder of the project.
 
 ### 2.2- The Docxap Tag
 
 Ximdex manages XML documents optimally preparing for its future transformations. Therefore, to begin the process of transformation (whether to render the document in the XML editor for publication or production servers), Ximdex adds a unique label at the beginning of the XML document and some additional attributes to our content. This label is the label **&lt;docxap&gt;**.
 
-For example, the <docxap> label could be:
+For example, the &lt;docxap&gt; label could be:
 
 ```<docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'  parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index" nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
   <!-- mi documento XML-->
   </docxap>```
 
-The additional benefit of adding this label is that we can stop worrying XML document format that we are creating. As discussed in section 1.2 of this document, the XML schema requires that there be a parent node and unique to each document to be considered well-formed XML. The label will act as <docxap> as parent node of all our documents in Ximdex.
+The additional benefit of adding this label is that we can stop worrying XML document format that we are creating. As discussed in section 1.2 of this document, the XML schema requires that there be a parent node and unique to each document to be considered well-formed XML. The label will act as &lt;docxap&gt; as parent node of all our documents in Ximdex.
 
-To view our label attached document that we just have to access the path <XIMDEX_HOME> / data / nodes /, where <XIMDEX_HOME> represents the path where you have installed on your machine Ximdex. In that directory will find the very structure of our project in Ximdex overturned the file system and all files structured (which we store in the folder ximdoc) are labeled <docxap> added.
+To view our label attached document that we just have to access the path <XIMDEX_HOME> / data / nodes /, where <XIMDEX_HOME> represents the path where you have installed on your machine Ximdex. In that directory will find the very structure of our project in Ximdex overturned the file system and all files structured (which we store in the folder ximdoc) are labeled &lt;docxap&gt; added.
 
 ### 2.3- A special template: templates_include.xsl
-Before commenting on the document transformation process conducted in Ximdex, let's consider template_include.xsl file.
+Before commenting on the document transformation process conducted in Ximdex, let's consider **template_include.xsl** file.
 
 This template simply contains a list of all existing XSL templates in the section to which it belongs. It aims to unite the inclusion of all XSL that exist in that section and that may be involved in the transformation.
 
 Your content could be something like this:
 
-<?xml version="1.0" encoding="UTF-8"?>
+```<?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
 <xsl:include href="parrafo.xsl"/>
 <xsl:include href="lista.xsl"/>
 ...
-</xsl:stylesheet>
+</xsl:stylesheet>```
 
 His generation is automatic whenever climbed a XSL template section, so we should not worry about keeping it.
 
-This template is referenced in the template docxap.xsl (not to be confused with the label <docxap>) as follows:
+This template is referenced in the template **docxap.xsl** (not to be confused with the label &lt;docxap&gt;) as follows:
 
-<?xml version="1.0" encoding="utf-8"?>
+```<?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
 <xsl:include href="http://myserver.com/<Ximdex_Home>/data/nodes/ruta/a/ximptd/templates_include.xsl"/>
  	<xsl:template name="docxap" match="docxap">
 	</xsl:template>
-</xsl:stylesheet> 
+</xsl:stylesheet>``` 
 
-### 2.4 Transformation login
+### 2.4 Transformation proccess
 
 The basic logic that follows the Ximdex transformation engine when processing an XML document and apply the templates is:
 
