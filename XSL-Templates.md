@@ -20,3 +20,29 @@ We explain in detail each of its parts:
 * **Content:** It is what it is bounded between labels start and end of the XML element. In the simplest case is just unstructured text, but can also include other elements, and can reach a recursive hierarchical structure, which is what characterizes the XML language.
 
 Finally, note that for considering a well-formed XML, there needs to be a single parent node that is the **root** of the whole structure.
+
+# Introduction to content transformation on Ximdex.
+
+The structure Ximdex Project Manager to work with independent projects. Each of the projects has a repository Ximdex transformation templates (XSL templates) common to the different servers contained in each project. These templates are stored in the folder ximptd. To become more familiar with the interface Ximdex please read the manual interface description Ximdex.
+
+Also, a server node within each project can contain different levels Ximdex (or sections) where sorting and organizing information, for hierarchical directories of a filesystem.
+
+[Image1]
+
+Each of these levels contains a folder with XML documents that make up the information (ximdoc folder) and another folder where you store your own XSL templates that level (ximptd too).
+
+RNG visualization templates are stored in the folder ximpvd that is unique for each project. This folder contains files with the. Xml structures that define our documents. We have as many as different documents we handle in our portal.
+
+## Ximdex transformation engine
+The Ximdex transformation engine is responsible for process and convert XML documents contained in Ximdex, generating an output in the format selected by the user.
+Use for this transformation templates specified within the document level or, alternatively, that falls in the common folder to the project.
+
+## The Docxap Tag
+
+Ximdex manages XML documents optimally preparing for its future transformations are fast and instant. Therefore, to begin the process of transformation (whether to render the document in the XML editor for publication or production servers) adds a unique label at the beginning of the XML document to add a number of additional attributes to our content. This label is the label <docxap>.
+
+For example, the label <docxap> could be:
+
+  <docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'  parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index" nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
+  <!-- mi documento XML-->
+  </docxap>
