@@ -95,3 +95,177 @@ The basic logic that follows the Ximdex transformation engine when processing an
 1. Once located the template processing, the output engine replaces the contents of the XML tag for the content of the template transformation.
 
 1. This process is repeated recursively until the treatment end of the XML document.
+
+### 2.5- Channels
+A channel is the result of the transformation of an XML document to a specified output format.
+For each channel associated with the XML document, Ximdex generate a different document with the extension specified in the channel. This allows us to obtain different type files such as: html, jsp, pdf, txt, xml or php as a result of the transformation of XML.
+For our XSL transformation can change depending on the channel, change the attribute Ximdex channel docxap the main label. That is, for a given document and N-channel N Ximdex create XML documents that contain the tag docxap the channel attribute specifying the expected output format.
+In addition, the label adds an attribute docxap main channels with the list of available channels in the system, separated by commas.
+
+### 2.6- Transformation templates
+Transformation templates or XSL's are used by Ximdex transformation engine to convert XML documents starting in pre-departure or preset channel by users within Ximdex.
+Processing templates are themselves XML documents always have the following scheme:
+
+```<?xml version="1.0" encoding="utf-8"?>
+     <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+          <xsl:template name="mi_template" match="mi_template">
+          <!-- CONTENIDO DE LA PLANTILLA MI_TEMPLATE -->
+     </xsl:template>
+</xsl:stylesheet>```
+Where mi_template represents the XSL template name being edited.
+
+### 2.7- Elements and templates
+
+We assume that each element (ie, label) to transform the XML document corresponds to an XSL template. The name of the files processing templates provided must match the name of the XML elements to transform over the. Xsl.
+Thus, the label will be transformed by <PARA> XSL parrafo.xsl call and its contents will be:
+```<?xml version="1.0" encoding="utf-8"?>
+     <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+          <xsl:template name="parrafo" match="parrafo">
+          <!-- CONTENIDO DE LA PLANTILLA PARRAFO -->
+     </xsl:template>
+</xsl:stylesheet>
+```
+The XML tag attributes are used as modifiers when building a template, ie intervene in the process of generation can make the transformation template act in different ways depending on their values.
+The way to access these properties is using the syntax @ attribute. Later programming with structures need to use this syntax to create different processing flows as document properties.
+A simple example might be, given the following XML element:
+```<parrafo clase=”negrita”> Lorem ipsum dolor sit amet</parrafo>```
+donde la etiqueta <parrafo> tiene un atributo clase cuyo valor es negrita. Si este documento se transformase a HTML, según lo definido en su plantilla de transformación XSL, probablemente su salida sería:
+```<p class=”bold”> Lorem ipsum dolor sit amet</p>```
+It has become a label <PARA> <p> HTML element and attribute class has been translated into a CSS class called bold.
+The template can also detect if there is no class attribute and assign the default paragraph style, or even invoke a special template in that case. All this will be discussed later in the programming structures.
+The content of these templates will always be subject to consistent or output channel that is transforming. It is the case, for example, a printing focused channel should not receive pictures or menus that could be our site, and to print a document that we only need the content itself.
+
+### 2.8- Recursive execution templates
+When we want to continue the execution of the templates corresponding to the current internal elements that we are processing is need to indicate to the processor automatically continue without stop and eat the other labels you are.
+For example, if the XML document starting out:
+```<parrafo>
+		<lista>
+		<item>
+			<parrafo>texto texto...</parrafo>
+		</item>
+		<item>
+			<lista>
+				<item>...contenido item...</item>
+				...
+			</lista>
+		</item>
+		<item>
+			<parrafo>texto texto...</parrafo>
+		</item>
+		</lista>
+</parrafo>```
+
+and paragraph templates defined for the list and the item: utside:
+```<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+      <xsl:template name="parrafo" match="parrafo">
+          <p><xsl:apply-templates/></p>
+     </xsl:template>
+</xsl:stylesheet>
+
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+      <xsl:template name="lista" match="lista">
+          <ul><xsl:apply-templates/></ul>
+     </xsl:template>
+</xsl:stylesheet>
+
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+      <xsl:template name="item" match="item">
+          <li><xsl:apply-templates/></li>
+     </xsl:template>
+</xsl:stylesheet>```
+
+First, parrafo.xsl template execution, to continue with the evaluation of the document would continue with lista.xsl, then item.xsl. Then again with the paragraph, and thus recursively parsed until the end of the document. The XSL tag that does all this is <xsl:apply-templates/>.
+The output we would get would be:
+``` ...
+<p>
+	<ul>
+		<i>
+			<p>texto texto...</p>
+		</li>
+		<li>
+			<ul>
+				<li>...contenido item...</li>
+				...
+			</ul>
+		</li>
+		<li>
+			<p>texto texto...</p>
+		</li>
+	</ul>
+</p>
+... 
+```
+
+### 2.9- Macros
+Macros are Ximdex mechanism that allows referring to specific files within a template and resolve when processing on the host routes.
+There are two macros: dotdot and pathto. The first lets you refer to a file by name while the second uses as a parameter the numerical identifier of the file (its node ID in Ximdex).
+Some examples:
+```<script src="@@@RMXimdex.dotdot(common/funciones.js)@@@" type="text/javascript" />
+<img border="0" src="@@@RMXimdex.dotdot(images/grafico.gif)@@@" />
+<script language="JavaScript">
+	window.open("@@@RMXimdex.pathto(13937)@@@");
+</:script>```
+At the time of executing the templates macros expressions would be replaced by the names of the corresponding files with a relative path relative to enable locate right from the level of the output XML document to the level at which the file is resource structure Ximdex levels.
+
+### 2.10- auxiliary Templates
+They are often used transformation templates that correspond to XML elements, but merely serve to maintain a separate code fragment in a separate module, which improves the overall maintenance code.
+A very common use of this feature is to create a separate XSL template necessary JavaScript functions or other CSS styles to be applied to document elements.
+```<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+ <xsl:template name="INCLUDE_estilos" match="INCLUDE_estilos"> 
+          <link href="@@@RMximdex.dotdot(css/default.css)@@@" rel="stylesheet" type="text/css" media="screen"/>
+          <style type="text/css">
+     #menu{position: absolute; left: 0px; top: 0px; height: 100%; z-index: 1;}
+     #lineaderecha {position: absolute; left: 769px; top: 61px;}
+     #foto {position: absolute; left: 645px; top: 155px;}
+     #contenido {position: absolute; left: 170px; top: 90px; width: 599px; height: 310px; z-index: 2;}
+      ...
+      ...
+     </style>
+ </xsl:template>
+</xsl:stylesheet>
+     
+
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+ <xsl:template name="INCLUDE_funciones_comunes" match="INCLUDE_funciones_comunes"> 
+     <script language="JavaScript1.3" type="text/javascript">
+     <![CDATA[
+          function mifuncion(){
+	...
+          }	
+      ...
+     ]]>
+     </script>
+     <script src="@@@RMXimdex.dotdot(common/funciones.js)@@@" type="text/javascript" />
+</xsl:template>
+</xsl:stylesheet>```
+
+Then you only need to invoke them by name in the template you wish to use:
+```
+<mi_plantilla>
+...
+<xsl:call-template name="INCLUDE_estilos"/>
+<xsl:call-template name="INCLUDE_funciones_comunes"/>
+...
+</mi_plantilla>
+```
+These templates are also very useful aids when a particular XML tag, depending on the value of one of its attributes, it undergoes various transformations. In this case you can create a different template for each case thereby achieving better code organization.
+The following example is based on the distinction between the language of the document as the value of the label attribute <docxap> language. Distinguish English and Spanish as languages ​​in our system, so we will implement a couple of test conditions to know where to continue the flow of transformation.
+```<?xml version="1.0" encoding="utf-8"?> 
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0"> 
+<xsl:param name="xmlcontent"/> 
+<xsl:include href="http://scriptum.us.es/ximdex31/data/nodes/BUS/ximPTD/templates_include.xsl"/> 
+<xsl:template name="docxap" match="docxap"> 
+      <xsl:if test="ancestor-or-self::*[@idioma][1]/@idioma = 'es'"> 
+           <xsl:call-template name="docxap-ides"/> 
+      </xsl:if> 
+     <xsl:if test="ancestor-or-self::*[@idioma][1]/@idioma = 'en'"> 
+            <xsl:call-template name="docxap-iden"/> 
+      </xsl:if> 
+</xsl:template> 
+</xsl:stylesheet>
+```
