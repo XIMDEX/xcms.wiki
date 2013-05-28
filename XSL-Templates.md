@@ -6,7 +6,8 @@ Its main advantage is that it is a simple format, standard, extensible, besides 
 ### 1.1- XML compared with HTML
 As HTML, XML language is based on _tags_ or _labels_, that is, words in angle brackets ( _<_ and _>_ ), and _attributes_ of the form:
 
-```name = "value" ```
+ ```name = "value"```
+
 
 But while in HTML each tag and attribute define a closed behavior, often associated with the appearance to be presented in a browser, XML uses the tags only to enter data, leaving the interpretation of the data to the application that is using the file.
 
