@@ -16,13 +16,13 @@ Thus, for example, a label _<p>_ in an XML file does not have to be necessarily 
 ### 1.2- Parts of a XML element
 XML element means each of the pieces of information that make up an XML document, and has the general format:
 
-```&lt;element attribute1=”value1” attribute2=”value2”&gt;… content …&lt;/element&gt;```
+ ```<element attribute1=”value1” attribute2=”value2”>... content ...</element>```
 
 We explain in detail each of its parts:
 
 * **Tags:** They must always be enclosed in angle brackets ('<' and '>') and always specify the closing tag, with the possibility of using an abbreviated syntax if the element has no content: 
 
-```&lt;element attribute2="value2" attribute1="value1"/&gt;```
+ ```<element attribute2="value2" attribute1="value1"/>```
 
 As a recommendation, the name chosen for the labels should be descriptive enough to easily identify the purpose of the item.
 * **Properties or attributes:** They are additional information that is added to the XML element in its opening tag, always with the format _attribute = "value"_, being obligatory quotes. You can add as many attributes as necessary.
@@ -52,9 +52,13 @@ Ximdex manages XML documents optimally preparing for its future transformations.
 
 For example, the &lt;docxap&gt; label could be:
 
-```<docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'  parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index" nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
-  <!-- mi documento XML-->
-  </docxap>```
+    <docxap idioma="es" tipo_documento="rng-mi-documento.xml"  nodeid = '46004'
+    parentnodeid = '46003'   proyecto="Mi_Proyecto" servido r="myserver.com" documento="index"
+    nombre_documento="Inicio del portal"   canal=""  canales="web" canales_desc="Web"> 
+
+    <!-- mi documento XML-->
+
+    </docxap>
 
 The additional benefit of adding this label is that we can stop worrying XML document format that we are creating. As discussed in section 1.2 of this document, the XML schema requires that there be a parent node and unique to each document to be considered well-formed XML. The label will act as &lt;docxap&gt; as parent node of all our documents in Ximdex.
 
@@ -67,12 +71,12 @@ This template simply contains a list of all existing XSL templates in the sectio
 
 Your content could be something like this:
 
-```<?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
-<xsl:include href="parrafo.xsl"/>
-<xsl:include href="lista.xsl"/>
-...
-</xsl:stylesheet>```
+    <?xml version="1.0" encoding="UTF-8"?>
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+        <xsl:include href="parrafo.xsl"/>
+        <xsl:include href="lista.xsl"/>
+        ...
+    </xsl:stylesheet>
 
 His generation is automatic whenever climbed a XSL template section, so we should not worry about keeping it.
 
