@@ -124,19 +124,24 @@ Where **my_template** represents the XSL template name being edited.
 
 We assume that each element (ie, label) to transform the XML document corresponds to an XSL template. The name of the files processing templates provided must match the name of the XML elements to transform over the. Xsl.
 Thus, the label will be transformed by <PARA> XSL parrafo.xsl call and its contents will be:
-```<?xml version="1.0" encoding="utf-8"?>
-     <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
-          <xsl:template name="parrafo" match="parrafo">
-          <!-- CONTENIDO DE LA PLANTILLA PARRAFO -->
-     </xsl:template>
-</xsl:stylesheet>
-```
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+        <xsl:template name="parrafo" match="parrafo">
+            <!-- CONTENIDO DE LA PLANTILLA PARRAFO -->
+        </xsl:template>
+    </xsl:stylesheet>
+
 The XML tag attributes are used as modifiers when building a template, ie intervene in the process of generation can make the transformation template act in different ways depending on their values.
 The way to access these properties is using the syntax @ attribute. Later programming with structures need to use this syntax to create different processing flows as document properties.
 A simple example might be, given the following XML element:
-```<parrafo clase=”negrita”> Lorem ipsum dolor sit amet</parrafo>```
+
+    <paragraph class=”boldie”> Lorem ipsum dolor sit amet</paragraph>
+
 donde la etiqueta <parrafo> tiene un atributo clase cuyo valor es negrita. Si este documento se transformase a HTML, según lo definido en su plantilla de transformación XSL, probablemente su salida sería:
-```<p class=”bold”> Lorem ipsum dolor sit amet</p>```
+
+    <p class=”bold”> Lorem ipsum dolor sit amet</p>
+
 It has become a label <PARA> <p> HTML element and attribute class has been translated into a CSS class called bold.
 The template can also detect if there is no class attribute and assign the default paragraph style, or even invoke a special template in that case. All this will be discussed later in the programming structures.
 The content of these templates will always be subject to consistent or output channel that is transforming. It is the case, for example, a printing focused channel should not receive pictures or menus that could be our site, and to print a document that we only need the content itself.
@@ -144,22 +149,23 @@ The content of these templates will always be subject to consistent or output ch
 ### 2.8- Recursive execution templates
 When we want to continue the execution of the templates corresponding to the current internal elements that we are processing is need to indicate to the processor automatically continue without stop and eat the other labels you are.
 For example, if the XML document starting out:
-```<parrafo>
-		<lista>
-		<item>
-			<parrafo>texto texto...</parrafo>
-		</item>
-		<item>
-			<lista>
-				<item>...contenido item...</item>
-				...
-			</lista>
-		</item>
-		<item>
-			<parrafo>texto texto...</parrafo>
-		</item>
-		</lista>
-</parrafo>```
+
+    <paragraph>
+        <list>
+	    <item>
+	        <paragraph>...text...</paragraph>
+	    </item>
+	    <item>
+	        <list>
+		    <item>...item content...</item>
+		    ...
+		</list>
+	    </item>
+	    <item>
+                <paragraph>...text...</paragraph>
+	    </item>
+        </list>
+    </paragraph>
 
 and paragraph templates defined for the list and the item: utside:
 ```<?xml version="1.0" encoding="utf-8"?>
