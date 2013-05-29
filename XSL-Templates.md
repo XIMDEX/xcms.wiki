@@ -82,12 +82,12 @@ His generation is automatic whenever climbed a XSL template section, so we shoul
 
 This template is referenced in the template **docxap.xsl** (not to be confused with the label &lt;docxap&gt;) as follows:
 
-```<?xml version="1.0" encoding="utf-8"?>
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
-<xsl:include href="http://myserver.com/<Ximdex_Home>/data/nodes/ruta/a/ximptd/templates_include.xsl"/>
- 	<xsl:template name="docxap" match="docxap">
+    <?xml version="1.0" encoding="utf-8"?>
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+    <xsl:include href="http://myserver.com/<Ximdex_Home>/data/nodes/ruta/a/ximptd/templates_include.xsl"/>
+        <xsl:template name="docxap" match="docxap">
 	</xsl:template>
-</xsl:stylesheet>``` 
+    </xsl:stylesheet>
 
 ### 2.4 Transformation proccess
 
@@ -111,13 +111,14 @@ In addition, the label adds an attribute docxap main channels with the list of a
 Transformation templates or XSL's are used by Ximdex transformation engine to convert XML documents starting in pre-departure or preset channel by users within Ximdex.
 Processing templates are themselves XML documents always have the following scheme:
 
-```<?xml version="1.0" encoding="utf-8"?>
-     <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
-          <xsl:template name="mi_template" match="mi_template">
-          <!-- CONTENIDO DE LA PLANTILLA MI_TEMPLATE -->
-     </xsl:template>
-</xsl:stylesheet>```
-Where mi_template represents the XSL template name being edited.
+    <?xml version="1.0" encoding="utf-8"?>
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+        <xsl:template name="my_template" match="my_template">
+            <!-- MY_TEMPLATE CONTENT -->
+        </xsl:template>
+    </xsl:stylesheet>
+
+Where **my_template** represents the XSL template name being edited.
 
 ### 2.7- Elements and templates
 
