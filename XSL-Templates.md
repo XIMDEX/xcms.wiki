@@ -241,43 +241,45 @@ A very common use of this feature is to create a separate XSL template necessary
 </xsl:stylesheet>
      
 
-<?xml version="1.0" encoding="utf-8"?>
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
- <xsl:template name="INCLUDE_funciones_comunes" match="INCLUDE_funciones_comunes"> 
-     <script language="JavaScript1.3" type="text/javascript">
-     <![CDATA[
-          function mifuncion(){
-	...
-          }	
-      ...
-     ]]>
-     </script>
-     <script src="@@@RMXimdex.dotdot(common/funciones.js)@@@" type="text/javascript" />
-</xsl:template>
-</xsl:stylesheet>```
+    <?xml version="1.0" encoding="utf-8"?>
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+        <xsl:template name="INCLUDE_common_functions" match="INCLUDE_common_function"> 
+        
+        <script language="JavaScript1.3" type="text/javascript">
+        <![CDATA[
+        function my_function(){
+	 ...
+             }	
+         ...
+        ]]>
+        </script>
+        <script src="@@@RMXimdex.dotdot(common/functions.js)@@@" type="text/javascript" />
+        
+        </xsl:template>
+    </xsl:stylesheet>
 
 Then you only need to invoke them by name in the template you wish to use:
-```
-<mi_plantilla>
-...
-<xsl:call-template name="INCLUDE_estilos"/>
-<xsl:call-template name="INCLUDE_funciones_comunes"/>
-...
-</mi_plantilla>
-```
+
+    <my_plantilla>
+    ...
+    <xsl:call-template name="INCLUDE_estilos"/>
+    <xsl:call-template name="INCLUDE_funciones_comunes"/>
+    ...
+    </my_plantilla>
+
 These templates are also very useful aids when a particular XML tag, depending on the value of one of its attributes, it undergoes various transformations. In this case you can create a different template for each case thereby achieving better code organization.
 The following example is based on the distinction between the language of the document as the value of the label attribute <docxap> language. Distinguish English and Spanish as languages ​​in our system, so we will implement a couple of test conditions to know where to continue the flow of transformation.
-```<?xml version="1.0" encoding="utf-8"?> 
-<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0"> 
-<xsl:param name="xmlcontent"/> 
-<xsl:include href="http://scriptum.us.es/ximdex31/data/nodes/BUS/ximPTD/templates_include.xsl"/> 
-<xsl:template name="docxap" match="docxap"> 
-      <xsl:if test="ancestor-or-self::*[@idioma][1]/@idioma = 'es'"> 
-           <xsl:call-template name="docxap-ides"/> 
-      </xsl:if> 
-     <xsl:if test="ancestor-or-self::*[@idioma][1]/@idioma = 'en'"> 
-            <xsl:call-template name="docxap-iden"/> 
-      </xsl:if> 
-</xsl:template> 
-</xsl:stylesheet>
-```
+
+    <?xml version="1.0" encoding="utf-8"?> 
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0"> 
+        <xsl:param name="xmlcontent"/> 
+        <xsl:include href="http://myserver.com/ximdex/data/nodes/MyProject/ximPTD/templates_include.xsl"/> 
+        <xsl:template name="docxap" match="docxap"> 
+            <xsl:if test="ancestor-or-self::*[@lang][1]/@lang = 'es'"> 
+                <xsl:call-template name="docxap-ides"/> 
+            </xsl:if> 
+            <xsl:if test="ancestor-or-self::*[@lang][1]/@lang = 'en'"> 
+                <xsl:call-template name="docxap-iden"/> 
+            </xsl:if> 
+        </xsl:template> 
+    </xsl:stylesheet>
