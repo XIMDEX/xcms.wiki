@@ -30,13 +30,13 @@ Ximdex improves the business processes of enterprises and organizations storing 
 ***
 One of the most important features of Ximdex is its template-oriented development. The structure of each document and its elements is completely free. Your choose how the documents' structure it's going to be.
 
-Before you create documents you have to implement a pair of templates: a _visual template_ and a _transformation template_.
+Before you create documents you have to implement a pair of files: a _schema_ and a _transformation template_.
 
-On the **visual template** you must define the existing elements and the relations between them. For example, you can define an _address book_ that is built with _contact cards_, and each _contact card_ has a _name_, an _email_ and _telephone number_.
+On the **schema** you must define all the existing elements that exists on your XML documents and the relations between them. For example, you can define an _address book_ that is built with _contact cards_, and each _contact card_ has a _name_, an _email_ and _telephone number_.
 
 **Transformation Templates** are used to renderíze our raw XML content into the language we have defined for our website: PHP, HTML, JSP,...
 
-Nowadays, we are using [RNG schema](http://relaxng.org) for visual templates and [XSLT](http://www.w3.org/TR/xslt) for transformation templates.
+Nowadays, we are using [RNG schema](http://relaxng.org) for schemas and [XSLT](http://www.w3.org/TR/xslt) for transformation templates.
 
 See [here](templates_examples) some templates examples.
 
