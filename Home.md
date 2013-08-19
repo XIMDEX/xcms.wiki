@@ -22,5 +22,8 @@
   * [Documentation](wiki/docum)
   * [Contribute](wiki/contribute)
 
+## A deeper look into Ximdex CMS
+  * [List of Ximdex CMS's types of nodes](wiki/NodeTypes-list)
+  * [List of Ximdex CMS's Actions](wiki/Actions-list)
 
 ***
