@@ -5,16 +5,14 @@
 ## News
 (16th May 2013) [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
 
-## Start Point
-* [What is Ximdex?](wiki/What-is-Ximdex?)
-* [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
-* [Ximdex basics](wiki/Ximdex-Basics)
-* [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
-* [Ximdex CMS DEMO](http://demo.ximdex.com)
+## Getting started
+ * [What is Ximdex?](wiki/What-is-Ximdex?)
+ * [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
+ * [Ximdex basics](wiki/Ximdex-Basics)
+ * [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
+ * [Ximdex CMS DEMO](http://demo.ximdex.com)
 
-
-## What are you looking for?
-
+## Ximdex CMS resource center
   * [Tutorials](wiki/tutorials)
   * [Recipes](wiki/Recipes)
   * [FAQ's](wiki/faqs)
@@ -22,7 +20,7 @@
   * [Documentation](wiki/docum)
   * [Contribute](wiki/contribute)
 
-## A deeper look into Ximdex CMS
+## A deeper look into Ximdex CMS...
   * [List of Ximdex CMS's types of nodes](wiki/NodeTypes-list)
   * [List of Ximdex CMS's Actions](wiki/Actions-list)
 
