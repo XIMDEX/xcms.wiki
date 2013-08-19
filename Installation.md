@@ -1,1 +1,1 @@
-First of all, you have to download
+The following steps are only a quick reference with the main steps to get Ximdex CMS running in a few minutes. The whole description and more information about how to install Ximdex CMS can be found [here](https://github.com/XIMDEX/ximdex/blob/master/INSTALLATION)
