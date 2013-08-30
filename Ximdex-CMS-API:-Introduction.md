@@ -37,3 +37,4 @@ being _MY_SECRET_PHRASE_ a string or sentence invented by you. Write down the **
 being _key_value_ and _iv_value_ the values annotated in the first step.
 
 And that's all. The Ximdex API is now ready to be queried by any API client.
+
