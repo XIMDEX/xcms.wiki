@@ -11,7 +11,7 @@
  * [Installing Ximdex CMS](wiki/Installation)
  * [Ximdex basics](wiki/Ximdex-Basics)
  * [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
- * Access to [Ximdex CMS DEMO](http://demo.ximdex.com)
+ * Access to [Ximdex CMS on-line demo](http://demo.ximdex.com)
 
 ## Ximdex CMS resource center
   * [Tutorials](wiki/tutorials)
@@ -24,6 +24,6 @@
 ## A deeper look into Ximdex CMS...
   * [List of Ximdex CMS's types of nodes](wiki/NodeTypes-list)
   * [List of Ximdex CMS's Actions](wiki/Actions-list)
-  * Ximdex CMS API (Coming soon...)
+  * Ximdex CMS API ((wiki/Ximdex-CMS-API))
 
 ***
