@@ -1,12 +1,12 @@
 Now it's time to describe all the actions that this version of the Ximdex API provides. For every one of them we are going to mention:
 
-* a short description, 
-* the URL to access it, 
-* the needed parameters, 
-* the expected response 
-* and a brief example of use.
+* a short _description_, 
+* the _URL_ to access it, 
+* the needed _parameters_, 
+* the expected _response_ 
+* and a brief _example_ of use.
 
-## Actions Provided:
+## Avaliable Actions
 
 * Login
 * Languages
