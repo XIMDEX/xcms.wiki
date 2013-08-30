@@ -1,4 +1,3 @@
-# Ximdex API Description
 The Ximdex API allows to perform some actions onto Ximdex CMS (like query for information on channels and nodetypes, create new documents, publish them, etc) without using the Ximdex CMS web user interface. 
 
 Through Ximdex API you can efficiently create and manage a large amount of data, automating repetitive actions usually done using the Ximdex CMS UI.
