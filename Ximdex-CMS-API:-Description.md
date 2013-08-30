@@ -23,10 +23,10 @@ All the requests that Ximdex API handles have a similar format:
 where:
 
 * **HTTP_M:** They are the http methods: GET or POST. The actions provided by the Ximdex API can be requested using anyone of them. Right now it doesn’t matter if the request is made using GET or POST. You only must add the parameters in the correct way depending on the http method selected:
-if POST method:
-`curl -X POST --data "PARAMS" http://my_server/ximdex/api/action[/method]`
-if GET method:
-`curl -X GET "http://my_server/ximdex/api/action[/method]?PARAMS"`
+            1. if **POST** method:
+            `curl -X POST --data "PARAMS" http://my_server/ximdex/api/action[/method]`
+            1. if **GET** method:
+            `curl -X GET "http://my_server/ximdex/api/action[/method]?PARAMS"`
 * **PARAMS:** could be the specific values that the action needs to perform correctly the request. The order of the different parameters could be any.
 * **action:** would be any action described in section 2.3. Optionally, an action could have one or more methods.
 
