@@ -8,7 +8,7 @@ Now it's time to describe all the actions that this version of the Ximdex API pr
 
 ## Avaliable Actions
 
-* Login
+* [Login](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Login)
 * Languages
 * Channels
 * NodeType
