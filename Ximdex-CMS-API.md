@@ -1,5 +1,5 @@
-1. [Introduction](Ximdex-CMS-API:-Introduction)
-1. [Descripction](Ximdex-CMS-API:-Description)
+1. [Introduction](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Introduction)
+1. [Descripction](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Description)
 1. [Actions](wiki/Ximdex-CMS-API:-Actions)
 1. [Examples](wiki/Ximdex-CMS-API:-Examples)
 1. [FAQs](wiki/Ximdex-CMS-API:-FAQs)
