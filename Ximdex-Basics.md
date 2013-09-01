@@ -1,8 +1,15 @@
-In order to have a first global idea about how Ximdex works, we describe here a few _topics_ you must know about **Ximdex CMS**.
+In order to have a first global idea about how Ximdex CMS works, we describe here a few _topics_ you must know about it.
 
-### Ximdex is based on NodeTypes
+### Ximdex CMS implemets its own MVC architecture
 ***
-All the documents in Ximdex are stored in a **tree structure**, so we call them **nodes**. If a node doesn't contain other nodes, it's a terminal node or a leaf node.
+Ximdex CMS has a set of classes and interfaces which together implements the [Model-View-Controller software design pattern](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
+The basic architecture is shown in the following image:
+
+This architecture is based on the [Zend framework](http://framework.zend.com/) and in [Mojavi3](http://www.mojavi.org/tag/mojavi-3/).
+
+### Ximdex CMS is based on NodeTypes
+***
+All the documents in Ximdex CMS are stored in a **tree structure**, so we call them **nodes**. If a node doesn't contain other nodes, it's a terminal node or a leaf node.
 
 Each node has an associated **NodeType** (see the complete [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we are dealing with.
 
