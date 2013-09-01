@@ -5,6 +5,8 @@ In order to have a first global idea about how Ximdex CMS works, we describe her
 Ximdex CMS has a set of classes and interfaces which together implements the [Model-View-Controller software design pattern](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller).
 The basic architecture is shown in the following image:
 
+[Ximdex CMS MVC Architecture image]
+
 This architecture is based on the [Zend framework](http://framework.zend.com/) and in [Mojavi3](http://www.mojavi.org/tag/mojavi-3/).
 
 ### Ximdex CMS is based on NodeTypes
