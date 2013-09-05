@@ -8,7 +8,7 @@ This token contains information about the user who is performing the login and t
 |   **Parameters**   |  **user** (required): Ximdex CMS's username. It must exists previously.
 | | **pass** (required): Password for this user.  |
 | **Response** | **ximtoken**: token now associated to the user while the time defined on the TokenTTL lasts. It would be needed to perform all the secured actions provided by the Ximdex API.    |
-|Example|    |
-|POST Request #1|`curl -X POST --data "user=johndoe&pass=my_pass" http://example.org/ximdex/api/login`|
-|GET Request #1|`curl -X GET "http://example.org/ximdex/api/login? user=johndoe&pass=my_pass"`|
-|Response #1|`{"error":0,"data":{"ximtoken":"ajVhcGx0aFBHZnlERVNiZ0huUkZjRldDSmpIZ3QwRzlNRjlHaitGZ3NLci9HNldIejlpazNlSjA0Q2gzUXJwVjlvcEhXUlkwaU5GZHVybkZ0endGR2c9PQ=="}}`|
+|**Example**|    |
+|_POST Request #1_|`curl -X POST --data "user=johndoe&pass=my_pass" http://example.org/ximdex/api/login`|
+|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/login? user=johndoe&pass=my_pass"`|
+|_Response #1_|`{"error":0,"data":{"ximtoken":"ajVhcGx0aFBHZnlERVNiZ0huUkZjRldDSmpIZ3QwRzlNRjlHaitGZ3NLci9HNldIejlpazNlSjA0Q2gzUXJwVjlvcEhXUlkwaU5GZHVybkZ0endGR2c9PQ=="}}`|
