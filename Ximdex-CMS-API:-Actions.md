@@ -9,8 +9,9 @@ Now it's time to describe all the actions that this version of the Ximdex API pr
 ## Avaliable Actions
 
 * [Login](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Login)
-* Languages
-* Channels
-* NodeType
-* Node
-* Search
+* [Languages](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Languages)
+* [Channels](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Channels)
+* [NodeType](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-NodeType)
+* [Node](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Node)
+* [Search](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Search)
+* [Preview](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-Preview)
