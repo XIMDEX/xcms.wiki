@@ -14,3 +14,16 @@ Channels in Ximdex CMS represent the different output formats of your documents.
 |_POST Request #2_|`curl -X POST --data "channelid=10001&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/channel`|
 |_GET Request #2_|`curl -X GET "http://example.org/ximdex/api/channel?channelid=10001&ximtoken=XXABCDEFGHXX"`|
 |_Response #2_|`{"error":0,"data":[{"IdChannel":"10001","Name":"html","Description":"Html channel"}]}`|
+
+Let's see now how to know which channels are associated with a specific node:
+
+| Description   | Get the channel of an specific node of Ximdex CMS |
+| :------------- |:-------------|
+| **URL**      | /api/channel/node |
+|   **Parameters**   |  **ximtoken** (required): session token obtained with the login action.
+| | **nodeid** (required): the node ID we want to get its associated channels. |
+| **Response** | Array of channels containing the following information about each one: **IdChannel**, the channel id, **Name**, the name of the channel and **Description**, the channel description.   |
+|**Example**|    |
+|_POST Request #1_|`curl -X POST --data "nodeid=10065&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/channel/node`|
+|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/channel/node?nodeid=10065&ximtoken=XXABCDEFGHXX"`|
+|_Response #1_|`{"error":0,"data":[{"IdChannel":"10001","Name":"html","Description":"Html channel"}]}`|
