@@ -8,7 +8,9 @@ Channels in Ximdex CMS represent the different output formats of your documents.
 | | **channelid** (optional): if present, the info of this specific channel will be returned. |
 | **Response** | Array of channels containing the following information about each one: **IdChannel**, the channel id, **Name**, the name of the channel and **Description**, the channel description.   |
 |**Example**|    |
-|_POST Request #1_|`curl -X POST --data "ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/lang`|
-|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/lang?ximtoken=XXABCDEFGHXX"`|
-|_Response #1_|`{"error":0,"data":[{"IdLanguage":"10002","Name":"Spanish","IsoName":"es"},{"IdLanguage":"10003","Name":"English","IsoName":"en"}]}`|
-|_POST Request #2_|`curl -X POST --data "langid=10002&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/lang`|
+|_POST Request #1_|`curl -X POST --data "ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/channel`|
+|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/channel?ximtoken=XXABCDEFGHXX"`|
+|_Response #1_|`{"error":0,"data":[{"IdChannel":"10001","Name":"html","Description":"Html channel"},{"IdChannel":"10192","Name":"print","Description":"Print channel"}]}`|
+|_POST Request #2_|`curl -X POST --data "channelid=10001&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/channel`|
+|_GET Request #2_|`curl -X GET "http://example.org/ximdex/api/channel?channelid=10001&ximtoken=XXABCDEFGHXX"`|
+|_Response #2_|`{"error":0,"data":[{"IdChannel":"10001","Name":"html","Description":"Html channel"}]}`|
