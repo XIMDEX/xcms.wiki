@@ -7,6 +7,9 @@ Ximdex CMS provides multiple languages that you can enable on the Control Panel.
 | | **langid** (optional): if present, the info of this specific language will be returned. |
 | **Response** | Array of channels containing the following information about each one: **IdChannel**, the channel id, **Name**, the name of the channel and **Description**, the channel description.   |
 |**Example**|    |
-|_POST Request #1_|`curl -X POST --data "user=johndoe&pass=my_pass" http://example.org/ximdex/api/login`|
-|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/login? user=johndoe&pass=my_pass"`|
-|_Response #1_|`{"error":0,"data":{"ximtoken":"ajVhcGx0aFBHZnlERVNiZ0huUkZjRldDSmpIZ3QwRzlNRjlHaitGZ3NLci9HNldIejlpazNlSjA0Q2gzUXJwVjlvcEhXUlkwaU5GZHVybkZ0endGR2c9PQ=="}}`|
+|_POST Request #1_|`curl -X POST --data "ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/lang`|
+|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/lang?ximtoken=XXABCDEFGHXX"`|
+|_Response #1_|`{"error":0,"data":[{"IdLanguage":"10002","Name":"Spanish","IsoName":"es"},{"IdLanguage":"10003","Name":"English","IsoName":"en"}]}`|
+|_POST Request #2_|`curl -X POST --data "langid=10002&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/lang`|
+|_GET Request #2_|`curl -X GET "http://example.org/ximdex/api/lang?langid=10002&ximtoken=XXABCDEFGHXX"`|
+|_Response #2_|`{"error":0,"data":[{"IdLanguage":"10002","Name":"Spanish","IsoName":"es"}]}`|
