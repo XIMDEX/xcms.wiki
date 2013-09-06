@@ -5,9 +5,10 @@ This action is the most powerful of all actions that the Ximdex API provides. It
 ## Available methods:
 
 * [Get full information about a node.](https://github.com/XIMDEX/ximdex/wiki/Ximdex-CMS-API:-NodeInfo)
+* [Get the content](Ximdex-CMS-API:-NodeGetContent)
 * [Publish a node]
 * [Create a node]
 * [Get the associated schemes]
 * [Set a content]
-* [Get the content]
+
 
