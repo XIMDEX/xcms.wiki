@@ -16,6 +16,6 @@ This is simplest action you can perform into a node: retrieve information about 
 ||**parent**: The ID of the parent node.
 ||**children**: object with the ID’s, names and nodetypes of the children if exist or null if it has no children.
 |**Example**|    |
-|_POST Request #1_|`curl -X POST --data "ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/nodetype`|
-|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/nodetype?ximtoken=XXABCDEFGHXX"`|
-|_Response #1_|`{"error":0,"data":[{"idnodetype":"5001","name":"Root","description":"Root node of Ximdex","mimetype":"httpd\/unix-directory"},{"idnodetype":"5002","name":"ControlCenter","description":"Ximdex control center","mimetype":"httpd\/unix-directory"}, … ]}`|
+|_POST Request #1_|`curl -X POST --data "nodeid=10000&ximtoken=XXABCDEFGHXX" http://example.org/ximdex/api/node`|
+|_GET Request #1_|`curl -X GET "http://example.org/ximdex/api/node?nodeid=10000&ximtoken=XXABCDEFGHXX"`|
+|_Response #1_|`{"error":0,"data":{"nodeid":"10000","nodeType":"5012","name":"Projects","version":0,"creationDate":null,"modificationDate":null,"path":"\/Ximdex\/Projects","parent":"1","children":[{"nodeid":"10784","name":"AddressBook","nodetype":"5013"},{"nodeid":"10819","name":"Picasso","nodetype":"5013"},{"nodeid":"10894","name":"api-test","nodetype":"5013"}]}}`|
