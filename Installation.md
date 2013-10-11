@@ -7,9 +7,9 @@ We suppose that you have copied the whole Ximdex CMS folder into your **Web Dire
 
 Also, you might know the priviledged user (root) to the MySQL database.
 
-### The Installation proccess
+### The Installation process
 
-In a terminal, go inside the Ximdex CMS main folder (e.g /var/www/ximdex_34/) and run the following command to start the installation proccess:
+In a terminal, go inside the Ximdex CMS main folder (e.g /var/www/ximdex_34/) and run the following command to start the installation process:
 
 `$> ./install/install.sh`
 
@@ -32,4 +32,4 @@ Once it has executed, you will be prompted to give the following information.
 1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
 1. **That's all!**. Now you can access to the URL you typed in step 8 and the Ximdex CMS login screen will appear.
 
-If you have any trouble during this proccess, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
+If you have any trouble during this process, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
