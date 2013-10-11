@@ -9,7 +9,7 @@ Also, you might know the priviledged user (root) to the MySQL database.
 
 ### The Installation proccess
 
-In a terminal, go inside the Ximdex CMS (e.g /var/www/ximdex_34/) folder and run the following command to start the installation proccess:
+In a terminal, go inside the Ximdex CMS main folder (e.g /var/www/ximdex_34/) and run the following command to start the installation proccess:
 
 `$> ./install/install.sh`
 
