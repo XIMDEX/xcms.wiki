@@ -23,7 +23,7 @@ Once it has executed, you will be prompted to give the following information.
 1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you are sharing the MySQL server with another application. By default it would be an user with the **same name** as the folder where Ximdex CMS is.
 1. **User database password:** You have to type the password twice for the user you choose in the previous step.
 1. **Ximdex Host:** Here you have to type the URL where your Ximdex CMS is going to be accessed. By default would be **http://localhost/<XimdexCMS_foldername>**.
-1. ***Ximdex Path:* The complete path in your server where Ximdex CMS is located. By default it will be **/var/www/<XimdexCMS_foldername>**.
+1. **Ximdex Path:** The complete path in your server where Ximdex CMS is located. By default it will be **/var/www/<XimdexCMS_foldername>**.
 1. **Ximdex admin user:** username for the Ximdex CMS admin. 
 1. **Ximdex admin password:** you have to type the Ximdex CMS admin user password twice.
 1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
