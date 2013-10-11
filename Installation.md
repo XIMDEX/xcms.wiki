@@ -29,4 +29,5 @@ Once it has executed, you will be prompted to give the following information.
 1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
 1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
 1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
-1. **installing a new crontab task:** Ximdex CMS requires to install a crontab task into the system for publication issues. 
+1. **Installing a new crontab task:** Ximdex CMS requires to install a crontab task into the system for publication issues. 
+1. **That's all!**. Now you can access to the URL you typed in step 8 and the Ximdex CMS login screen will appear.
