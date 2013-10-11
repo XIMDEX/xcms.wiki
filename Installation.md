@@ -15,8 +15,8 @@ $> ./install/install.sh
 
 Once it has executed, you will be prompted to give the following information.
 
-1) **Database server:** Where is your MySQL database? By default Ximdex CMS expect to be in **localhost**.
-2) **Database port:** In what port is your database answering to the requests? By default Ximdex CMS uses the MySQL default port, the port **3306**.
-3) **Admin database user:** By default is the **root** user but it can be changed for another priviledged user on the database.
-4) **Admin database password:** You have to type twice the priviledged user password.
-5) **Database name:** How will your Ximdex database be named? By default Ximdex CMS uses the same name that its folder.
+1. **Database server:** Where is your MySQL database? By default Ximdex CMS expect to be in **localhost**.
+1. **Database port:** In what port is your database answering to the requests? By default Ximdex CMS uses the MySQL default port, the port **3306**.
+1. **Admin database user:** By default is the **root** user but it can be changed for another priviledged user on the database.
+1. **Admin database password:** You have to type twice the priviledged user password.
+1. **Database name:** How will your Ximdex database be named? By default Ximdex CMS uses the same name that its folder.
