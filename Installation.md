@@ -1,11 +1,11 @@
 The following steps are only a quick reference with the main steps to get Ximdex CMS running in a few minutes. The whole description and more information about how to install Ximdex CMS can be found [here](https://github.com/XIMDEX/ximdex/blob/master/INSTALLATION)
 
 ### Before installing Ximdex CMS
-Ximdex CMS needs a Unix-like operative system to work properly. Take a look at the technical requirements to know what it's needed.
+Ximdex CMS needs a Unix-like operating system to work properly. Take a look at the technical requirements to know what it's needed.
 
 We suppose that you have copied the whole Ximdex CMS folder into your **Web Directory** (commonly, in Apache Web Server, used to be **/var/www/**)
 
-Also, you might know the priviledged user (root) to the MySQL database.
+Also, during the installation, you will need to specify a database user which has to have right privileges for creating databases and users.
 
 ### The Installation process
 
