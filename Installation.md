@@ -22,4 +22,11 @@ Once it has executed, you will be prompted to give the following information.
 1. **Database name:** How will your Ximdex database be named? By default Ximdex CMS uses the **same name** that its folder.
 1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it's not appropiate if you are sharing the MySQL server with another applications. By default it would be an user with the **same name** that the folder where Ximdex CMS is.
 1. **User database password:** You have to type twice the password for the user you choose in the previous step.
-1. **Ximdex Host:** Here you have to type de URL where your Ximdex CMS is going to be accessed.
+1. **Ximdex Host:** Here you have to type de URL where your Ximdex CMS is going to be accessed. By default would be **http://localhost/<XimdexCMS_foldername>**.
+1. ***Ximdex Path:* The complete path in your server where Ximdex CMS is located. By default will be **/var/www/<XimdexCMS_foldername>**.
+1. **Ximdex admin user:** username for the Ximdex CMS admin. 
+1. **Ximdex admin password:** you have to type twice the Ximdex CMS admin user password.
+1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
+1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
+1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
+1. **installing a new crontab task:** Ximdex CMS requires to install a crontab task into the system for publication issues. 
