@@ -30,6 +30,6 @@ Once executed and checked the important packages installed (php-gd, php-pear,...
 1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
 1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
 1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
-1. **That's all!**. Now you can access to the URL you typed in step 8 and the Ximdex CMS login screen will appear.
+1. **That's all!**. Now you can access to the URL you typed in **step 8** and the Ximdex CMS login screen will appear.
 
 If you have any trouble during this process, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
