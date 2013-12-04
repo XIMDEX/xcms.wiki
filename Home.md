@@ -25,5 +25,7 @@
   * [List of Ximdex CMS's types of nodes](wiki/NodeTypes-list)
   * [List of Ximdex CMS's Actions](wiki/Actions-list)
   * [Ximdex CMS API](wiki/Ximdex-CMS-API)
+  * [Ximdex Macros] (Macros)
+
 
 ***
