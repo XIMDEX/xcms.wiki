@@ -21,7 +21,7 @@ This graph show you how:
 If you select **rendering in Ximdex**, the [transformation proccess](transformationprocess) work in the local server: takes the XSLT templates and your document and makes the magic!. Nevertheless, if you select **rendering in client**, the transformation process is executed on the _remote server_, so Ximdex sends the raw XML of your document with the address where the XSLT templates are stored in.
 
 ### How can I activate the ontology service on my Ximdex CMS local instance?
-
+***
 This service is provided via **Xowl module**, so you need to install it if you want to add _semantic tags_ or _enrich_ your documents with external references.
 
 The installation process is simple. In your terminal screen, locate the Ximdex CMS root directory and execute this command:
@@ -36,5 +36,8 @@ Optionally, you can interact with an intalled [LMF instance](https://code.google
 
 `$> Do you want to define a LMF Service? [Y/n]: y`
 
-`$> Url to LMF Server: http://localhost:8080`
+`$> Url to LMF Server: http://localhost:8080/LMF`
  
+Once you have successfully configured this module you will be able to deal with **DbPedia entities** as Person, Organizations, Places, ...
+
+![Semantic Tags](https://dl.dropboxusercontent.com/s/amxzne2bhj8l0jp/semantic_tags.png "Semantic Tags")
