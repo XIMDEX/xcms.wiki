@@ -19,3 +19,14 @@ Ximdex is capable to renderize your documents statically on the same server wher
 This graph show you how:
 
 If you select **rendering in Ximdex**, the [transformation proccess](transformationprocess) work in the local server: takes the XSLT templates and your document and makes the magic!. Nevertheless, if you select **rendering in client**, the transformation process is executed on the _remote server_, so Ximdex sends the raw XML of your document with the address where the XSLT templates are stored in.
+
+### How can I activate the ontology service on my Ximdex CMS local instance?
+
+This service is provided via **Xowl module**, so you need to install it if you want to add _semantic tags_ or _enrich_ your documents with external references.
+
+The installation process is simple. In your terminal screen, locate the Ximdex CMS root directory and execute this command:
+
+`$> ./install/module.sh install Xowl` (notice the capital 'X')
+
+This service is provided by our servers, so to maintain some access control we provide you a key (the _Xowl Key_) to enable it.
+
