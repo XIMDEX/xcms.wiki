@@ -32,3 +32,9 @@ This service is provided by our servers, so to maintain some access control we p
 
 Ask us for your key writting an email at _soporte at ximdex dot com_.
 
+Optionally, you can interact with an intalled [LMF instance](https://code.google.com/p/lmf/) if you type its http URL during the installation process like this:
+
+`$> Do you want to define a LMF Service? [Y/n]: y`
+
+`$> Url to LMF Server: http://localhost:8080`
+ 
