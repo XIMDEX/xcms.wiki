@@ -30,3 +30,5 @@ The installation process is simple. In your terminal screen, locate the Ximdex C
 
 This service is provided by our servers, so to maintain some access control we provide you a key (the _Xowl Key_) to enable it.
 
+Ask us for your key writting an email at _soporte at ximdex dot com_.
+
