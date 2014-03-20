@@ -27,4 +27,4 @@ $config[THE_LOG::LOGGER_NAME]['getter_params']['file'] = &$config[Action_log::LO
  * fatal ($msg). Priority level 5
 
 ### Existent logs in Ximdex CMS.
- * [Action_log](/Action_log). Log every called action and the result status.
+ * [Action_log](Action_log). Log every called action and the result status.
