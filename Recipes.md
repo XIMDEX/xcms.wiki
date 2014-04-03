@@ -25,4 +25,4 @@ Once you have created an empty project, you have to define a _node Server_ that 
 
 ![Add Server](https://dl.dropboxusercontent.com/s/nqhgzp8p09m7rx1/addserver.png "Add Server")
 
-Ximdex CMS will create for you the basic folder structure for your web project.
+Ximdex CMS will create for you the basic folder structure for your web project: images folder, css folder, common files folder, documents folder, ...
