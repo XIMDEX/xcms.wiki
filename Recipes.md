@@ -6,6 +6,8 @@ Hungry? :P
 
 ## Installing Ximdex (easy)
 
+Just follow these instructions and in a few minutes, you will be able to manage your stuff!
+
 ## Create a new Project (easy)
 In Ximdex CMS there are two ways if you want to create q new project on the system. The first one is performing directly on the tree on the left the action **Add new project** by clicking with the right (or the left, too) button over the _Projects_ node:
 
