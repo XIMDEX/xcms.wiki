@@ -17,6 +17,7 @@ The second one is on the welcome screen:
 
 Both actions shows you the project's creation form. You only must specify the **name**, the preferred publication **channel** (_HTML_ by default) and, optionally, a sample theme to start with.
 
+![Add Project 2](https://dl.dropboxusercontent.com/s/3x35cu8kxdbsusg/addproject3.png "Add Project 3")
 
 ## Create a new Server (medium)
 
