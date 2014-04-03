@@ -24,3 +24,5 @@ Both actions shows you the project's creation form. You only must specify the **
 Once you have created an empty project, you have to define a _node Server_ that represents to your web server where to publish your resources and pages. Perform the **Add new server** action over your project's name and a simple form for the new server's name will be displayed.
 
 ![Add Server](https://dl.dropboxusercontent.com/s/nqhgzp8p09m7rx1/addserver.png "Add Server")
+
+Ximdex CMS will create for you the basic folder structure for your web project.
