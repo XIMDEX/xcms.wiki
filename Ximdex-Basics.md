@@ -21,7 +21,7 @@ Each node has an associated **NodeType** (see the complete [NodeTypes list](Node
 ***
 Each NodeType associates specific actions. This actions are the operations that you can do on your nodes (see the [Actions list](Actions-list) as reference).
 
-![Ximdex Actions](http://www.ximdex.com/images/github/actions.png)
+![Ximdex Actions](https://dl.dropboxusercontent.com/s/t6un46nca5wd03k/actions.png "Actions on Server Node")
 
 You will find these actions definitions on the **actions folder** (see [code structure](codestructure) for further information).
 
