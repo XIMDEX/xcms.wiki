@@ -15,7 +15,7 @@ All the documents in Ximdex CMS are stored in a **tree structure**, so we call t
 
 Each node has an associated **NodeType** (see the complete [NodeTypes list](NodeTypes-list)). That NodeType defines what kind of node we are dealing with.
 
-![Ximdex Tree Structure](http://www.ximdex.com/images/github/tree.png)
+![Ximdex Tree Structure](https://dl.dropboxusercontent.com/s/fs4i1yupznxfkje/tree.png "Tree folder structure")
 
 ### Ximdex is MVC oriented: Actions on nodes
 ***
