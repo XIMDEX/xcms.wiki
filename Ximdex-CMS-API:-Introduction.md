@@ -1,5 +1,5 @@
 # Introduction
-This part of the Ximdex's wifi is focused on describing the **Ximdex API** released with the new version **3.5** of **Ximdex CMS**. Reading this you will understand how this API works and how to interact with Ximdex CMS building your own API clients.
+This part of the Ximdex's wiki is focused on describing the **Ximdex API** released with the new version **3.5** of **Ximdex CMS**. Reading this you will understand how this API works and how to interact with Ximdex CMS building your own API clients.
 
 Some knowledge about Ximdex CMS and its terminology is required, therefore we recommend you to read the [Ximdex CMS Interface Manual](http://ximdex.org/documentacion/Ximdex33_interfaz_en.pdf) if you need additional information about it.
 
