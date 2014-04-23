@@ -4,7 +4,7 @@ This part of the Ximdex's wiki is focused on describing the **Ximdex API** relea
 Some knowledge about Ximdex CMS and its terminology is required, therefore we recommend you to read the [Ximdex CMS Interface Manual](http://ximdex.org/documentacion/Ximdex33_interfaz_en.pdf) if you need additional information about it.
 
 ## Requirements
-To query the Ximdex API you need a **Ximdex CMS** instance installed on an accessible server. You can download it from this repository [here](https://github.com/XIMDEX/ximdex/archive/ximdex-3.4.tar.gz).
+To query the Ximdex API you need a **Ximdex CMS** instance installed on an accessible server. You can download it from this repository [here](https://github.com/XIMDEX/ximdex/releases).
 
 For the installation process a system console or terminal is needed to apply the instructions given in the _INSTALLATION_ file .
 
