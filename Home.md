@@ -3,8 +3,8 @@
 # Welcome to the Ximdex CMS wiki!
 
 ## News
-(17th Apr 2014) [Ximdex CMS v3.5 released!](wiki/ximdex-3.5-released)
-(16th May 2013) [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
+* (17th Apr 2014) [Ximdex CMS v3.5 released!](wiki/ximdex-3.5-released)
+* (16th May 2013) [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
 
 ## Getting started
  * [What is Ximdex?](wiki/What-is-Ximdex?)
