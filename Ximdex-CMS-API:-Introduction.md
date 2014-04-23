@@ -6,7 +6,7 @@ Some knowledge about Ximdex CMS and its terminology is required, therefore we re
 ## Requirements
 To query the Ximdex API you need a **Ximdex CMS** instance installed on an accessible server. You can download it from this repository [here](https://github.com/XIMDEX/ximdex/releases).
 
-For the installation process a system console or terminal is needed to apply the instructions given in the _INSTALLATION_ file .
+For the installation process a system console or terminal is required to follow the steps given in the _XIMDEX_INSTALL.sh_ file.
 
 Previously, you need to install and configure the **PHP curl extension** on your server. It comes by default since **PHP 4.0.2**, so the usually task is only to enable this extension in the _php.ini_ configuration file of your server. 
 
