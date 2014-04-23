@@ -11,7 +11,7 @@ For the installation process a system console or terminal is required to follow 
 Previously, you need to install and configure the **PHP curl extension** on your server. It comes by default since **PHP 4.0.2**, so the usually task is only to enable this extension in the _php.ini_ configuration file of your server. 
 
 ## API Configuration.
-To provide additional security in the connection between your API client and Ximdex CMS, you need to configure three parameters on the database, more specifically, into the Config table. 
+To provide additional security in the connection between your API client and Ximdex CMS, you need to configure _three parameters_ on the database, more specifically, into the **Config** table. 
 
 These parameters (the database fields have the same name) are:
 
