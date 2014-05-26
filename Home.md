@@ -18,7 +18,7 @@
   * [Tutorials](wiki/tutorials)
   * [Recipes](wiki/Recipes)
   * [FAQ's](wiki/faqs)
-  * [User's Guide](wiki/userguide)
+  * [User's Guide](wiki/User's-guide)
   * [Documentation](wiki/docum)
   * [Contribute](wiki/contribute)
 
