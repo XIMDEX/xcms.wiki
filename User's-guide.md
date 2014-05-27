@@ -3,6 +3,6 @@
 
 # Links/Email
 
-Creating a new link/email.
-Editing an existing link/email.
+Creating a new external link.
+Editing an existing external link.
 Checking links.
