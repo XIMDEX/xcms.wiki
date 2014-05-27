@@ -1,7 +1,7 @@
 # Ximdex User's guide
 [INTRO]
 
-### Links/Email
+### External links
 [Creating a new external link.](https://github.com/XIMDEX/ximdex/wiki/Creating-a-new-external-link)
 
 Editing an existing external link.
