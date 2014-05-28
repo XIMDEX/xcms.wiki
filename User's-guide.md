@@ -6,4 +6,4 @@
 
 [Editing an existing external link.](https://github.com/XIMDEX/ximdex/wiki/Editing-an-existing-external-link)
 
-Checking links.
+[Checking links.](https://github.com/XIMDEX/ximdex/wiki/Checking-links)
