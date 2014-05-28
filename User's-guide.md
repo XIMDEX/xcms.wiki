@@ -1,5 +1,5 @@
 # Ximdex User's guide
-[INTRO]
+On the following sections we show how to work with Ximdex CMS. Select your topic and read the main recipes.
 
 ### Dealing with external links
 * [Creating a new external link.](https://github.com/XIMDEX/ximdex/wiki/Creating-a-new-external-link)
