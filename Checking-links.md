@@ -1,6 +1,6 @@
 Check links is a helpful tool that allows us to check if links are enabled. To use this tool you have to click with mouse right button on a folder containing the links. Ximdex will open a contextual menu.
 
-(image5)
+[Image5](https://dl.dropboxusercontent.com/s/3mzumbm6ivznpxc/image5.png)
 
 In the contextual menu, click on "Check links". Ximdex will open a new tab with a query form to select the desired links to check inside the folder. In the first field, you can select if you want search in all fields or in a single field of the link. In the second one, you can select the query operation. In the last field, you must to introduce the query, if you want to check all links, you have to fill this input with *. You can, also, enable a checkbox to enable the subfolder search. When you finish filling fields, click on button "SEARCH".
 
