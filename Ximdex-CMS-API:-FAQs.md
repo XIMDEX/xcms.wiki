@@ -5,8 +5,8 @@ That's because your Apache2 web server is not properly configured. You should ed
 Here is an example:
 
 `<Directory /var/www/myximdex>
-        Options Indexes FollowSymLinks MultiViews
-        AllowOverride All
-        Order allow,deny
-        Allow from all
-    </Directory>`
+   Options Indexes FollowSymLinks MultiViews
+   AllowOverride All
+   Order allow,deny
+   Allow from all
+</Directory>`
