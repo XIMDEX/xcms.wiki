@@ -9,7 +9,7 @@
 ## Getting started
  * [What is Ximdex?](wiki/What-is-Ximdex?)
  * [Why is Ximdex different from others CMSs?](wiki/Differences-With-Others-CMSs)
- * [Installing Ximdex CMS](wiki/Installation)
+ * [Installation Guide](wiki/Installation)
  * [Ximdex basics](wiki/Ximdex-Basics)
  * [Who are we?](http://www.ximdex.com/compania-iden-idweb.html)
  * Access to [Ximdex CMS on-line demo](http://demo.ximdex.com)
