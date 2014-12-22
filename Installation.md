@@ -1,7 +1,10 @@
-The following instructions are only a quick reference with the main steps to get Ximdex CMS running in a few minutes. The whole description and more information about how to install Ximdex CMS can be found [here](https://github.com/XIMDEX/ximdex/blob/master/INSTALLATION)
+In the brand new version of Ximdex CMS you can run
+
 
 ### Before installing Ximdex CMS
-Ximdex CMS needs a Unix-like operating system to work properly. Take a look at the [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to know what it's needed.
+Ximdex CMS needs an Unix-like operating system to work properly. Take a look at the [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to know which packages are needed.
+
+![Install1](https://www.dropbox.com/s/rywn66s9ikpd5w8/install1.png?dl=0)
 
 We suppose that you have copied the whole Ximdex CMS folder into your **Web Directory** (commonly, in Apache Web Server, used to be **/var/www/**)
 
