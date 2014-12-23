@@ -60,4 +60,6 @@ Also
 1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
 1. **That's all!**. Now you can access to the URL you typed in **step 8** and the Ximdex CMS login screen will appear.
 
+![Finish](https://photos-1.dropbox.com/t/2/AACKlrlMDk-VyDEiN_UOtX4E7jL-u6bX0nscCyZEZCimfQ/12/6796675/png/1024x768/3/1419361200/0/2/install10.png/CIPrngMgASgBKAI/qVygoDIUlDV8hke7vHw-gdVLd-Nl6TGV0qjh4YlyISI)
+
 Please, if you have any trouble during this process, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
