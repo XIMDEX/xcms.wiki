@@ -8,7 +8,7 @@ You maybe should read first the  [technical requirements](http://ximdex.org/docu
 
 Anyway, the web installer will notice you about _wrong permissions_ on your web directory or _missing packages_ (like _php5-xsl_ or _php5-curl_, for example) when you check your system configuration at the first time:
 
-![Check config](https://photos-3.dropbox.com/t/2/AAB7bHv1h_guj5f2ki7IUwIJr7rIvVo1A4hlnFS5BqYtcw/12/6796675/png/1024x768/3/1419346800/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
+![Check server config image](https://photos-3.dropbox.com/t/2/AAB7bHv1h_guj5f2ki7IUwIJr7rIvVo1A4hlnFS5BqYtcw/12/6796675/png/1024x768/3/1419346800/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
 
 We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder.
 
