@@ -1,38 +1,55 @@
-In the brand new version of Ximdex CMS you can run
+**NEW!:** In the brand new version **3.6** of Ximdex CMS you can run the new **web installer**! 
+
+Read the following guide to see how. Please, you maybe should read first the  [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to check if your system is ready to work properly with Ximdex CMS.
+
+## Step#1: Welcome
+
+Anyway, the web installer will notice you about _wrong permissions_ on your web directory or _missing packages_ (like _php5-xsl_ or _php5-curl_, for example) when you check your system configuration at the first time:
+
+![Check config](https://photos-3.dropbox.com/t/2/AAB7bHv1h_guj5f2ki7IUwIJr7rIvVo1A4hlnFS5BqYtcw/12/6796675/png/1024x768/3/1419346800/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
+
+We suppose that you have copied the Ximdex CMS folder into your **web directory** (commonly, in Apache Web Server for Debian distributions, used to be **/var/www/**) and that you have full write permissions on that folder.
+
+![Install Ximdex CMS v.3.6](https://photos-1.dropbox.com/t/2/AACqG8QjUJDO0Gji2T8mkaQhQ5woACEKg5C8B34_kcsTfA/12/6796675/png/1024x768/3/1419346800/0/2/install1.png/CIPrngMgASgBKAI/lrusGsgK9fhdvDk3192Q3_uNTA-3IXELUVORKD6H8mk)
+
+Once you have installed the required packages and configured properly your web server, the web installer will let you start with the installation process by clicking:
+
+![Start](https://photos-3.dropbox.com/t/2/AACg5Me79hEya-3x9atAK2kueB0Bu_nF-JWpfrGKEFaVMw/12/6796675/png/1024x768/3/1419346800/0/2/install3.png/CIPrngMgASgBKAI/JSv9GlouJD08fU4UTdhYrivxw29arTH33_LARKiDO7U)
 
 
-### Before installing Ximdex CMS
-Ximdex CMS needs an Unix-like operating system to work properly. Take a look at the [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to know which packages are needed.
+## Step#2: Database configuration
 
-![Install1](https://dl-web.dropbox.com/get/ximdex/images/installation/install1.png?_subject_uid=6796675&w=AAA2Xs02TkR3KagOut6kdTg92saUu9dQ83_MDSGFm9Ok_g)
+Ximdex CMS needs a _mysql-like_ database like MySQL or MariaDB. You need to fill the root user and password in order to create the database.
 
-We suppose that you have copied the whole Ximdex CMS folder into your **Web Directory** (commonly, in Apache Web Server, used to be **/var/www/**)
+![Database](https://photos-6.dropbox.com/t/2/AAA8SDyqgkTqk1Pk6pAhAJM-DRNtP6rAXH_MUTyzpLuOvg/12/6796675/png/1024x768/3/1419350400/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
 
-Also, during the installation, you will need to specify a database user which has to have right privileges for creating databases and users.
+Some easy questions to answer:
 
-### The Installation process
+1. **Host:** _Where is your database?_ By default Ximdex CMS expect to be in **localhost**.
+1. **Port:** _In what port is your database answering to the requests?_ By default Ximdex CMS uses the MySQL default port, the port **3306**.
+1. **Database Admin User:** By default is the **root** user but it can be changed for another priviledged user on your database management system.
+1. **Database Admin password:** You have to type the priviledged user password.
+1. **Database name:** _How will your Ximdex database be named?_ By default Ximdex CMS uses the **same name** as its folder.
 
-In a terminal, located inside the Ximdex CMS main folder (e.g /var/www/ximdex_34/), run the following command to start the installation process:
+## Step#3: Initial settings
 
-`$> ./install/install.sh`
+After install the Ximdex CMS's database, we ask you for an _unprivilegded user_ to access to the database for security reasons:
 
-Once executed and checked the important packages installed (php-gd, php-pear,...), you will be prompted to give the following information.
+![User](https://photos-5.dropbox.com/t/2/AAAGXPgQaIu4iIC962PlK_0ywjrOI4cJ5KPZ-c988XwS7g/12/6796675/png/1024x768/3/1419350400/0/2/install6.png/CIPrngMgASgBKAI/yFTV7IOJ55NKn56-yHJXO18rySUX5F1qBU7lNrRagNE)
 
-1. **Database server:** Where is your MySQL database? By default Ximdex CMS expect to be in **localhost**.
-1. **Database port:** In what port is your database answering to the requests? By default Ximdex CMS uses the MySQL default port, the port **3306**.
-1. **Admin database user:** By default is the **root** user but it can be changed for another priviledged user on the database.
-1. **Admin database password:** You have to type the priviledged user password twice.
-1. **Database name:** How will your Ximdex database be named? By default Ximdex CMS uses the **same name** as its folder.
-1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you are sharing the MySQL server with another applications. By default it would be an user with the **same name** as the folder where Ximdex CMS is.
+1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you share the MySQL server with another applications. By default it would be an user with the **same name** as the folder where Ximdex CMS is.
 1. **User database password:** You have to type the password twice for the user you choose in the previous step.
-1. **Ximdex Host:** Here you have to type the URL where your Ximdex CMS is going to be accessed. By default would be **http://localhost/{XimdexCMS_foldername}**.
-1. **Ximdex Path:** The complete path in your server where Ximdex CMS is located. By default it will be **/var/www/{XimdexCMS_foldername}**.
-1. **Ximdex admin user:** username for the Ximdex CMS admin. 
-1. **Ximdex admin password:** you have to type the Ximdex CMS admin user password twice.
+
+Also 
+
+## Step#3: Initial settings
+
+1. **Ximdex admin user:** username for the Ximdex CMS admin user. We called Ximdex by default.
+1. **Ximdex admin password:** password for the admin user.
 1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
 1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
 1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
 1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
 1. **That's all!**. Now you can access to the URL you typed in **step 8** and the Ximdex CMS login screen will appear.
 
-If you have any trouble during this process, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
+Please, if you have any trouble during this process, go to the [FAQ's section](https://github.com/XIMDEX/ximdex/wiki/faqs) or email us at **help@ximdex.org**.
