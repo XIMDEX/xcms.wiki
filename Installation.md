@@ -10,7 +10,7 @@ Anyway, the web installer will notice you about _wrong permissions_ on your web 
 
 ![Check config](https://photos-3.dropbox.com/t/2/AAB7bHv1h_guj5f2ki7IUwIJr7rIvVo1A4hlnFS5BqYtcw/12/6796675/png/1024x768/3/1419346800/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
 
-We suppose that you have copied the Ximdex CMS folder into your **web directory** (commonly, in Apache Web Server for Debian distributions, used to be **/var/www/**) and that you have full write permissions on that folder.
+We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder.
 
 ![Install Ximdex CMS v.3.6](https://photos-1.dropbox.com/t/2/AACqG8QjUJDO0Gji2T8mkaQhQ5woACEKg5C8B34_kcsTfA/12/6796675/png/1024x768/3/1419346800/0/2/install1.png/CIPrngMgASgBKAI/lrusGsgK9fhdvDk3192Q3_uNTA-3IXELUVORKD6H8mk)
 
