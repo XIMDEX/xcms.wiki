@@ -1,6 +1,8 @@
-**NEW!:** In the brand new version **3.6** of Ximdex CMS you can run the new **web installer**! 
+# Installing Ximdex CMS v3.6 on your web server
 
-Read the following guide to see how. Please, you maybe should read first the  [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to check if your system is ready to work properly with Ximdex CMS.
+**NEW!:** In the brand new version **3.6** of Ximdex CMS you can run the new **web installer**! Read the following guide to see how. 
+
+You maybe should read first the  [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to check if your system is ready to work properly with Ximdex CMS.
 
 ## Step#1: Welcome
 
