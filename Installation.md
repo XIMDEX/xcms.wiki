@@ -31,22 +31,28 @@ Some easy questions to answer:
 1. **Database Admin password:** You have to type the priviledged user password.
 1. **Database name:** _How will your Ximdex database be named?_ By default Ximdex CMS uses the **same name** as its folder.
 
-## Step#3: Initial settings
-
 After install the Ximdex CMS's database, we ask you for an _unprivilegded user_ to access to the database for security reasons:
 
-![User](https://photos-5.dropbox.com/t/2/AAAGXPgQaIu4iIC962PlK_0ywjrOI4cJ5KPZ-c988XwS7g/12/6796675/png/1024x768/3/1419350400/0/2/install6.png/CIPrngMgASgBKAI/yFTV7IOJ55NKn56-yHJXO18rySUX5F1qBU7lNrRagNE)
+![User](https://photos-4.dropbox.com/t/2/AACvlm-Jx6a9esNTimco7pWp2nVUsgEKWAZ9vVvsL88ymQ/12/6796675/png/1024x768/3/1419354000/0/2/install5.png/CIPrngMgASgBKAI/K88wdB4CbX4502_Tp-P_Ob5fslj0YpkZYWZggAcs2uQ)
 
 1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you share the MySQL server with another applications. By default it would be an user with the **same name** as the folder where Ximdex CMS is.
 1. **User database password:** You have to type the password twice for the user you choose in the previous step.
 
-Also 
-
 ## Step#3: Initial settings
 
-1. **Ximdex admin user:** username for the Ximdex CMS admin user. We called Ximdex by default.
+In this step we ask you some additional information for the _admin user_ and the interface's language: 
+
+![User](https://photos-5.dropbox.com/t/2/AAAGXPgQaIu4iIC962PlK_0ywjrOI4cJ5KPZ-c988XwS7g/12/6796675/png/1024x768/3/1419350400/0/2/install6.png/CIPrngMgASgBKAI/yFTV7IOJ55NKn56-yHJXO18rySUX5F1qBU7lNrRagNE)
+
+1. **Ximdex admin user:** username for the Ximdex CMS admin user. We called **Ximdex** by default.
 1. **Ximdex admin password:** password for the admin user.
 1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
+
+Also 
+
+## Step#4: Initial settings
+
+
 1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
 1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
 1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
