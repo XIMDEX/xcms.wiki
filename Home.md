@@ -3,6 +3,7 @@
 # Welcome to the Ximdex CMS wiki!
 
 ## News
+* (12nd Dec 2014) [Ximdex CMS v3.6beta released!](wiki/ximdex-3.6-released)
 * (17th Apr 2014) [Ximdex CMS v3.5 released!](wiki/ximdex-3.5-released)
 * (16th May 2013) [Ximdex CMS v3.4 released!](wiki/ximdex-3.4-released)
 
