@@ -10,7 +10,9 @@ Anyway, the web installer will notice you about _wrong permissions_ on your web 
 
 ![Install Ximdex CMS v.3.6](https://photos-4.dropbox.com/t/2/AACaR2TlFDL29SBVeA6IhKZzbWmTcRUKMMD_1uJciNImFg/12/6796675/png/1024x768/3/1419588000/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
 
-We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder. Installer wizard will warn you about this and also suggest the commands that you must to execute to solve the problem.
+We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder. 
+
+Installer wizard will warn you about this and also it suggests you the commands that you have to execute to solve the problem.
 
 ![Check server config image](https://photos-6.dropbox.com/t/2/AACuAFrA3La8xAQeDVcluYEtxF4xbbtz-C6Uq4BcFiMfKQ/12/6796675/png/1024x768/3/1419584400/0/2/install1.png/CIPrngMgASgBKAI/lrusGsgK9fhdvDk3192Q3_uNTA-3IXELUVORKD6H8mk)
 
@@ -23,7 +25,7 @@ Once you have installed the required packages and configured properly your web s
 
 Ximdex CMS needs a _mysql-like_ database like MySQL or MariaDB. You need to fill the root user and password in order to create the database.
 
-![Database Parameters](https://photos-6.dropbox.com/t/2/AAA8SDyqgkTqk1Pk6pAhAJM-DRNtP6rAXH_MUTyzpLuOvg/12/6796675/png/1024x768/3/1419350400/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
+![Database Parameters](https://photos-5.dropbox.com/t/2/AABuYvzp-Qq93rvJMXYkoSg27swGj2jlSEB6AJLi9AG-Pw/12/6796675/png/1024x768/3/1419588000/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
 
 Some easy questions you should answer:
 
