@@ -2,7 +2,7 @@
 
 **NEW!:** In the brand new version **3.6** of Ximdex CMS you can run the new **web installer**! Read the following guide to see how. 
 
-You maybe should read first the  [technical requirements](http://ximdex.org/documentacion/requirements_en.html) to check if your system is ready to work properly with Ximdex CMS.
+You maybe should read the  [technical requirements](http://ximdex.org/documentacion/requirements_en.html) first to check if your system is ready to work properly with Ximdex CMS.
 
 ## Step#1: Welcome
 
@@ -10,22 +10,22 @@ Anyway, the web installer will notice you about _wrong permissions_ on your web 
 
 ![Install Ximdex CMS v.3.6](https://photos-4.dropbox.com/t/2/AACaR2TlFDL29SBVeA6IhKZzbWmTcRUKMMD_1uJciNImFg/12/6796675/png/1024x768/3/1419588000/0/2/install2.png/CIPrngMgASgBKAI/LwnFbcN4lbrOjXY-iqhGF27a_3ppIdFwrJI_CkAiPPM)
 
-We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder.
+We suppose that you have unzipped Ximdex CMS into your **web directory** (commonly, in Apache Web Server for Debian distributions, is located in **/var/www/** or **/var/www/html/**) and that you have full write permissions on that folder. Installer wizard will warn you about this and also suggest the commands that you must to execute to solve the problem.
 
 ![Check server config image](https://photos-6.dropbox.com/t/2/AACuAFrA3La8xAQeDVcluYEtxF4xbbtz-C6Uq4BcFiMfKQ/12/6796675/png/1024x768/3/1419584400/0/2/install1.png/CIPrngMgASgBKAI/lrusGsgK9fhdvDk3192Q3_uNTA-3IXELUVORKD6H8mk)
 
 Once you have installed the required packages and configured properly your web server, the web installer will let you start with the installation process by clicking:
 
-![Start](https://photos-3.dropbox.com/t/2/AACg5Me79hEya-3x9atAK2kueB0Bu_nF-JWpfrGKEFaVMw/12/6796675/png/1024x768/3/1419346800/0/2/install3.png/CIPrngMgASgBKAI/JSv9GlouJD08fU4UTdhYrivxw29arTH33_LARKiDO7U)
+![Start Installation](https://photos-3.dropbox.com/t/2/AACg5Me79hEya-3x9atAK2kueB0Bu_nF-JWpfrGKEFaVMw/12/6796675/png/1024x768/3/1419346800/0/2/install3.png/CIPrngMgASgBKAI/JSv9GlouJD08fU4UTdhYrivxw29arTH33_LARKiDO7U)
 
 
 ## Step#2: Database configuration
 
 Ximdex CMS needs a _mysql-like_ database like MySQL or MariaDB. You need to fill the root user and password in order to create the database.
 
-![Database](https://photos-6.dropbox.com/t/2/AAA8SDyqgkTqk1Pk6pAhAJM-DRNtP6rAXH_MUTyzpLuOvg/12/6796675/png/1024x768/3/1419350400/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
+![Database Parameters](https://photos-6.dropbox.com/t/2/AAA8SDyqgkTqk1Pk6pAhAJM-DRNtP6rAXH_MUTyzpLuOvg/12/6796675/png/1024x768/3/1419350400/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
 
-Some easy questions to answer:
+Some easy questions you should answer:
 
 1. **Host:** _Where is your database?_ By default Ximdex CMS expect to be in **localhost**.
 1. **Port:** _In what port is your database answering to the requests?_ By default Ximdex CMS uses the MySQL default port, the port **3306**.
