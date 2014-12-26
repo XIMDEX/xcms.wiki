@@ -23,14 +23,14 @@ Once you have installed the required packages and configured properly your web s
 
 ## Step#2: Database configuration
 
-Ximdex CMS needs a _mysql-like_ database like MySQL or MariaDB. You need to fill the root user and password in order to create the database.
+Ximdex CMS works with a _mysql-like_ database like MySQL or MariaDB. You need to fill the root user and password in order to create the database.
 
 ![Database Parameters](https://photos-5.dropbox.com/t/2/AABuYvzp-Qq93rvJMXYkoSg27swGj2jlSEB6AJLi9AG-Pw/12/6796675/png/1024x768/3/1419588000/0/2/install4.png/CIPrngMgASgBKAI/3bxrJkNmqi4SAehFAZ1rPQRI3i-ZEsDigoNhpJPCsTA)
 
 Some easy questions you should answer:
 
 1. **Host:** _Where is your database?_ By default Ximdex CMS expect to be in **localhost**.
-1. **Port:** _In what port is your database answering to the requests?_ By default Ximdex CMS uses the MySQL default port, the port **3306**.
+1. **Port:** _In what port is your database answering to requests?_ By default Ximdex CMS uses the MySQL's default port, the port **3306**.
 1. **Database Admin User:** By default is the **root** user but it can be changed for another priviledged user on your database management system.
 1. **Database Admin password:** You have to type the priviledged user password.
 1. **Database name:** _How will your Ximdex database be named?_ By default Ximdex CMS uses the **same name** as its folder.
@@ -39,8 +39,8 @@ After install the Ximdex CMS's database, we ask you for an _unprivilegded user_ 
 
 ![User](https://photos-4.dropbox.com/t/2/AACvlm-Jx6a9esNTimco7pWp2nVUsgEKWAZ9vVvsL88ymQ/12/6796675/png/1024x768/3/1419354000/0/2/install5.png/CIPrngMgASgBKAI/K88wdB4CbX4502_Tp-P_Ob5fslj0YpkZYWZggAcs2uQ)
 
-1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you share the MySQL server with another applications. By default it would be an user with the **same name** as the folder where Ximdex CMS is.
-1. **User database password:** You have to type the password twice for the user you choose in the previous step.
+1. **Database user:** The unpriviledged user that Ximdex CMS will use. Could be also the root user but it is not appropiate if you share the MySQL server with another applications.
+1. **User database password:** You have to type the new password.
 
 ## Step#3: Initial settings
 
@@ -52,9 +52,9 @@ In this step we ask you some additional information for the _admin user_ and the
 1. **Ximdex admin password:** password for the admin user.
 1. **Interface language:** here you have to select the language you prefer for the Ximdex CMS interface. Avaliables languages are: spanish, english, german and brazilian portuguese.
 
-Also 
+Also we ask you to share your usage statistics with us in order to keep improving our CMS.
 
-## Step#4: Initial settings
+## Step#4: Ximdex CMS's default modules
 
 
 1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
