@@ -66,7 +66,13 @@ Now, we are going to install some modules that help you to start working with Xi
 
 ![Ximdex Modules](https://photos-3.dropbox.com/t/2/AAAKzu4nDzJuackiFQu2c_YdyrwpKkWUeQtZF7m9_AJhNQ/12/6796675/png/1024x768/3/1419588000/0/2/install7.png/CIPrngMgASgBKAI/IRUId0t_uxEuilBwQ9I1yb_hjhpEXA_RNJBL7ApZ6vY)
 
+And thst's all!. The last screen on the installer shows you a couple of _crontab lines_ that you must add to your **cron** if you want to publish your content.
 
+![Get Started!](https://photos-5.dropbox.com/t/2/AAAj6hYMwDKdFBEgQSJp4BhbcigKr96sPJ-kGNTszAq2qg/12/6796675/png/1024x768/3/1419595200/0/2/install8.png/CIPrngMgASgBKAI/OCQdr29cMrQ8AbszX2GSi7UtdNZsN5iMHchi6D7YQFo)
+
+Clicking in the _Get Started!_ button, you will be redirect to the Ximdex CMS login form:
+
+![Login Form](https://photos-2.dropbox.com/t/2/AADJU1DfV-9HB4FQMI_J8s2wIYQJ8T23U9nZG_kykLxTMQ/12/6796675/png/1024x768/3/1419595200/0/2/install9.png/CIPrngMgASgBKAI/nJrt7eYjLw3mtk8gxkxjC6yXFWDqBvDRWtUVa5cTOXw)
 
 ![Finish](https://photos-1.dropbox.com/t/2/AACKlrlMDk-VyDEiN_UOtX4E7jL-u6bX0nscCyZEZCimfQ/12/6796675/png/1024x768/3/1419361200/0/2/install10.png/CIPrngMgASgBKAI/qVygoDIUlDV8hke7vHw-gdVLd-Nl6TGV0qjh4YlyISI)
 
