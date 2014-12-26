@@ -56,11 +56,17 @@ Also we ask you to share your usage statistics with us in order to keep improvin
 
 ## Step#4: Ximdex CMS's default modules
 
+Now, we are going to install some modules that help you to start working with Ximdex CMS. They are:
 
-1. **Demo projects:** Ximdex CMS provides some test projects to help the user with his first contact with Ximdex CMS.
-1. **Recommended modules:** Ximdex CMS allows you to install several modules to improve some features. 
-1. **Installing a new crontab task:** Ximdex CMS requires you to install a crontab task into the system for publication issues. 
-1. **That's all!**. Now you can access to the URL you typed in **step 8** and the Ximdex CMS login screen will appear.
+* **Xtags:** allows to tag your content based on well-known ontologies (Schema.org, for example) or with your own vocabularies.
+
+* **Xtour:** shows you a little tour with the main features of Ximdex CMS when you log in for the first time.
+
+* **Xnews:** helps you to create news and bulletins.
+
+![Ximdex Modules](https://photos-3.dropbox.com/t/2/AAAKzu4nDzJuackiFQu2c_YdyrwpKkWUeQtZF7m9_AJhNQ/12/6796675/png/1024x768/3/1419588000/0/2/install7.png/CIPrngMgASgBKAI/IRUId0t_uxEuilBwQ9I1yb_hjhpEXA_RNJBL7ApZ6vY)
+
+
 
 ![Finish](https://photos-1.dropbox.com/t/2/AACKlrlMDk-VyDEiN_UOtX4E7jL-u6bX0nscCyZEZCimfQ/12/6796675/png/1024x768/3/1419361200/0/2/install10.png/CIPrngMgASgBKAI/qVygoDIUlDV8hke7vHw-gdVLd-Nl6TGV0qjh4YlyISI)
 
