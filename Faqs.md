@@ -10,6 +10,11 @@ Maybe on your PHP error log you could read something like this: _"PHP Fatal erro
 
 Just changing the permissions on the **conf** and **logs** folders would solve the problem.
 
+### I select my own language during the install process but the Ximdex CMS's interface is still in english. What I do wrong?
+***
+
+Nothing! Sometimes your server (Debian, Ubuntu, ...) doesn't have your custom language installed, so Ximdex CMS can't translate its interface to that language.
+
 ### How can I create a new channel on Ximdex?
 ***
 It's easy. Go to the **Control Center** tab, and select the **Channel Manager**. There, create a new channel providing a _name_, an _extension_ (which will be appended to all your documents published on this new channel) and a _description_. Later, return to the Projects tab and select the new created channel on your server node by accesing to its _heritable properties_.
