@@ -1,12 +1,14 @@
 There are here a few usual questions that could be useful in the use of our Semantic CMS. If you can't find what you are lookin for, please, email us at _help@ximdex.org_. Thanks in advance!
 
-### What conditions are necessary to install Ximdex?
+### What requirements are necessary to install Ximdex?
 ***
-Ximdex Content Management System can be installed on any PC (or Mac) running with Linux or Windows. There isn't any large hardware requirements. The use of our decoupled publishing technology enables a large organization to be managed with a basic server computer.
+Ximdex Content Management System can be installed on any PC (or Mac) running with Linux or Windows. There isn't any large hardware requirements. The use of our decoupled publishing technology enables a large organization to be managed with a basic server computer. Once you have your Ximdex CMS installed, simply a current generation web browser is all that you need to manage all the Ximdex functions and features.
 
-### What are the needed requirements to manage content with Ximdex?
+### I downloaded Ximdex CMS but I'm not beable to see the installer.
 ***
-Once you have your Ximdex CMS installed, simply a current generation web browser is all that you need to manage all the Ximdex functions and features. Also, people who wants to snoop a little into Ximdex's 
+Maybe on your PHP error log you could read something like this: _"PHP Fatal error:  Uncaught exception 'UnexpectedValueException' with message 'The stream or file "/var/www/ximdex4/logs/xmd.log" could not be opened: failed to open stream: Permission denied"_.
+
+Just changing the permissions on the **conf** and **logs** folders would solve the problem.
 
 ### How can I create a new channel on Ximdex?
 ***
