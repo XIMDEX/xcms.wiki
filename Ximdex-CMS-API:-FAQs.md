@@ -11,4 +11,8 @@ Here is an example:
       Allow from all
     </Directory>
 
+Perhaps your Apache Server doesn't have enabled the mod rewrite module. To enable it, run this command (in Debian/Ubuntu):
+
+`$> sudo a2enmod rewrite`
+
 After that, restart your web server and try again!
