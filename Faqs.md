@@ -10,8 +10,7 @@ Maybe on your PHP error log you could read something like this: _"PHP Fatal erro
 
 Just changing the permissions on the **conf** and **logs** folders would solve the problem.
 
-chmod -R 775 logs/
-chmod -R 775 conf/
+`chmod -R 775 logs/ && chmod -R 775 conf/`
 
 ### I select my own language during the install process but the Ximdex CMS's interface is still in english. What I do wrong?
 ***
